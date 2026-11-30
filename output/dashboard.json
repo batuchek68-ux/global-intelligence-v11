@@ -1,43 +1,55 @@
 {
   "keywords": [
     [
+      "spains",
+      6
+    ],
+    [
       "after",
+      5
+    ],
+    [
+      "election",
       4
     ],
     [
-      "israeli",
-      4
+      "right",
+      3
     ],
     [
       "with",
       3
     ],
     [
-      "migrants",
+      "claims",
       3
+    ],
+    [
+      "sanchez",
+      3
+    ],
+    [
+      "far",
+      2
+    ],
+    [
+      "role",
+      2
+    ],
+    [
+      "first",
+      2
+    ],
+    [
+      "years",
+      2
     ],
     [
       "say",
-      3
+      2
     ],
     [
-      "war",
-      3
-    ],
-    [
-      "off",
-      3
-    ],
-    [
-      "why",
-      3
-    ],
-    [
-      "over",
-      3
-    ],
-    [
-      "still",
+      "questions",
       2
     ],
     [
@@ -45,83 +57,71 @@
       2
     ],
     [
-      "murder",
+      "blood",
       2
     ],
     [
-      "during",
+      "you",
       2
     ],
     [
-      "crete",
+      "from",
       2
     ],
     [
-      "greek",
+      "attack",
       2
     ],
     [
-      "more",
+      "before",
       2
     ],
     [
-      "talks",
-      2
-    ],
-    [
-      "they",
-      2
-    ],
-    [
-      "its",
-      2
-    ],
-    [
-      "return",
+      "not",
       2
     ]
   ],
   "topics": [
     {
+      "name": "spains",
+      "count": 6
+    },
+    {
       "name": "after",
+      "count": 5
+    },
+    {
+      "name": "election",
       "count": 4
     },
     {
-      "name": "israeli",
-      "count": 4
+      "name": "right",
+      "count": 3
     },
     {
       "name": "with",
       "count": 3
     },
     {
-      "name": "migrants",
+      "name": "claims",
       "count": 3
     },
     {
-      "name": "say",
+      "name": "sanchez",
       "count": 3
     },
     {
-      "name": "war",
-      "count": 3
+      "name": "far",
+      "count": 2
     },
     {
-      "name": "off",
-      "count": 3
+      "name": "role",
+      "count": 2
     },
     {
-      "name": "why",
-      "count": 3
-    },
-    {
-      "name": "over",
-      "count": 3
-    },
-    {
-      "name": "still",
+      "name": "first",
       "count": 2
     }
   ],
-  "updated_at": "2026-11-29 20:11:45.415264"
+  "updated_at": "2026-11-30 07:18:55.893631"
 }
