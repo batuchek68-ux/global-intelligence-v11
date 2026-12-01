@@ -1,39 +1,71 @@
 {
   "keywords": [
     [
-      "spains",
-      6
-    ],
-    [
-      "after",
-      5
-    ],
-    [
-      "election",
+      "new",
       4
     ],
     [
-      "right",
+      "over",
+      4
+    ],
+    [
+      "after",
+      4
+    ],
+    [
+      "says",
       3
     ],
     [
-      "with",
+      "judge",
       3
     ],
     [
-      "claims",
+      "how",
       3
     ],
     [
-      "sanchez",
-      3
-    ],
-    [
-      "far",
+      "burnham",
       2
     ],
     [
-      "role",
+      "warns",
+      2
+    ],
+    [
+      "tipping",
+      2
+    ],
+    [
+      "point",
+      2
+    ],
+    [
+      "time",
+      2
+    ],
+    [
+      "spains",
+      2
+    ],
+    [
+      "party",
+      2
+    ],
+    [
+      "speaks",
+      2
+    ],
+    [
+      "court",
+      2
+    ],
+    [
+      "must",
+      2
+    ],
+    [
+      "home",
       2
     ],
     [
@@ -41,87 +73,55 @@
       2
     ],
     [
-      "years",
+      "2026",
       2
     ],
     [
-      "say",
-      2
-    ],
-    [
-      "questions",
-      2
-    ],
-    [
-      "man",
-      2
-    ],
-    [
-      "blood",
-      2
-    ],
-    [
-      "you",
-      2
-    ],
-    [
-      "from",
-      2
-    ],
-    [
-      "attack",
-      2
-    ],
-    [
-      "before",
-      2
-    ],
-    [
-      "not",
+      "guilty",
       2
     ]
   ],
   "topics": [
     {
-      "name": "spains",
-      "count": 6
-    },
-    {
-      "name": "after",
-      "count": 5
-    },
-    {
-      "name": "election",
+      "name": "new",
       "count": 4
     },
     {
-      "name": "right",
+      "name": "over",
+      "count": 4
+    },
+    {
+      "name": "after",
+      "count": 4
+    },
+    {
+      "name": "says",
       "count": 3
     },
     {
-      "name": "with",
+      "name": "judge",
       "count": 3
     },
     {
-      "name": "claims",
+      "name": "how",
       "count": 3
     },
     {
-      "name": "sanchez",
-      "count": 3
-    },
-    {
-      "name": "far",
+      "name": "burnham",
       "count": 2
     },
     {
-      "name": "role",
+      "name": "warns",
       "count": 2
     },
     {
-      "name": "first",
+      "name": "tipping",
+      "count": 2
+    },
+    {
+      "name": "point",
       "count": 2
     }
   ],
-  "updated_at": "2026-11-30 07:18:55.893631"
+  "updated_at": "2026-12-01 01:31:55.497689"
 }
