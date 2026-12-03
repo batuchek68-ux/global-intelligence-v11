@@ -1,23 +1,27 @@
 {
   "keywords": [
     [
-      "who",
-      5
-    ],
-    [
-      "over",
+      "say",
       4
     ],
     [
-      "channel",
+      "next",
       3
     ],
     [
-      "edwards",
+      "year",
       3
     ],
     [
-      "tells",
+      "could",
+      3
+    ],
+    [
+      "years",
+      3
+    ],
+    [
+      "says",
       3
     ],
     [
@@ -25,81 +29,81 @@
       3
     ],
     [
-      "warren",
+      "how",
       3
     ],
     [
-      "buffett",
-      3
-    ],
-    [
-      "investor",
-      3
-    ],
-    [
-      "huw",
+      "denied",
       2
     ],
     [
-      "why",
+      "police",
       2
     ],
     [
-      "did",
+      "lawmakers",
       2
     ],
     [
-      "are",
+      "top",
       2
     ],
     [
-      "government",
+      "nvidia",
       2
     ],
     [
-      "congress",
+      "lawyer",
       2
     ],
     [
-      "china",
+      "contradicted",
       2
     ],
     [
-      "california",
+      "huang",
       2
     ],
     [
-      "vote",
+      "tech",
       2
     ],
     [
-      "john",
+      "public",
       2
     ],
     [
-      "sir",
+      "british",
+      2
+    ],
+    [
+      "kyiv",
       2
     ]
   ],
   "topics": [
     {
-      "name": "who",
-      "count": 5
-    },
-    {
-      "name": "over",
+      "name": "say",
       "count": 4
     },
     {
-      "name": "channel",
+      "name": "next",
       "count": 3
     },
     {
-      "name": "edwards",
+      "name": "year",
       "count": 3
     },
     {
-      "name": "tells",
+      "name": "could",
+      "count": 3
+    },
+    {
+      "name": "years",
+      "count": 3
+    },
+    {
+      "name": "says",
       "count": 3
     },
     {
@@ -107,21 +111,17 @@
       "count": 3
     },
     {
-      "name": "warren",
+      "name": "how",
       "count": 3
     },
     {
-      "name": "buffett",
-      "count": 3
+      "name": "denied",
+      "count": 2
     },
     {
-      "name": "investor",
-      "count": 3
-    },
-    {
-      "name": "huw",
+      "name": "police",
       "count": 2
     }
   ],
-  "updated_at": "2026-12-02 01:46:00.535964"
+  "updated_at": "2026-12-03 06:41:49.358570"
 }
