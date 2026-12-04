@@ -1,19 +1,51 @@
 {
   "keywords": [
     [
-      "says",
-      6
+      "what",
+      4
     ],
     [
-      "from",
-      5
+      "about",
+      4
     ],
     [
-      "after",
+      "trump",
+      4
+    ],
+    [
+      "man",
       3
     ],
     [
-      "sexual",
+      "woman",
+      3
+    ],
+    [
+      "dexter",
+      3
+    ],
+    [
+      "months",
+      3
+    ],
+    [
+      "nuclear",
+      3
+    ],
+    [
+      "new",
+      3
+    ],
+    [
+      "with",
+      3
+    ],
+    [
+      "years",
+      3
+    ],
+    [
+      "says",
       3
     ],
     [
@@ -21,107 +53,75 @@
       3
     ],
     [
-      "why",
-      3
-    ],
-    [
-      "trump",
-      3
-    ],
-    [
-      "returns",
-      3
-    ],
-    [
-      "bbc",
+      "jailed",
       2
     ],
     [
-      "hits",
+      "show",
       2
     ],
     [
-      "over",
+      "killer",
       2
     ],
     [
-      "cant",
+      "centre",
       2
     ],
     [
-      "how",
+      "say",
       2
     ],
     [
-      "record",
+      "sarov",
       2
     ],
     [
-      "david",
-      2
-    ],
-    [
-      "jason",
-      2
-    ],
-    [
-      "online",
-      2
-    ],
-    [
-      "predator",
-      2
-    ],
-    [
-      "are",
-      2
-    ],
-    [
-      "her",
+      "call",
       2
     ]
   ],
   "topics": [
     {
-      "name": "says",
-      "count": 6
+      "name": "what",
+      "count": 4
     },
     {
-      "name": "from",
-      "count": 5
-    },
-    {
-      "name": "after",
-      "count": 3
-    },
-    {
-      "name": "sexual",
-      "count": 3
-    },
-    {
-      "name": "into",
-      "count": 3
-    },
-    {
-      "name": "why",
-      "count": 3
+      "name": "about",
+      "count": 4
     },
     {
       "name": "trump",
+      "count": 4
+    },
+    {
+      "name": "man",
       "count": 3
     },
     {
-      "name": "returns",
+      "name": "woman",
       "count": 3
     },
     {
-      "name": "bbc",
-      "count": 2
+      "name": "dexter",
+      "count": 3
     },
     {
-      "name": "hits",
-      "count": 2
+      "name": "months",
+      "count": 3
+    },
+    {
+      "name": "nuclear",
+      "count": 3
+    },
+    {
+      "name": "new",
+      "count": 3
+    },
+    {
+      "name": "with",
+      "count": 3
     }
   ],
-  "updated_at": "2026-12-04 07:38:23.293922"
+  "updated_at": "2026-12-04 20:32:10.199231"
 }
