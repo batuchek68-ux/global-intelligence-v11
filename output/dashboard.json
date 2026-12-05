@@ -1,11 +1,19 @@
 {
   "keywords": [
     [
-      "what",
+      "after",
+      6
+    ],
+    [
+      "pilot",
       4
     ],
     [
-      "about",
+      "strait",
+      4
+    ],
+    [
+      "hormuz",
       4
     ],
     [
@@ -13,23 +21,11 @@
       4
     ],
     [
-      "man",
+      "testimony",
       3
     ],
     [
-      "woman",
-      3
-    ],
-    [
-      "dexter",
-      3
-    ],
-    [
-      "months",
-      3
-    ],
-    [
-      "nuclear",
+      "john",
       3
     ],
     [
@@ -37,57 +33,69 @@
       3
     ],
     [
-      "with",
+      "f16",
       3
     ],
     [
-      "years",
+      "near",
       3
     ],
     [
-      "says",
-      3
-    ],
-    [
-      "into",
-      3
-    ],
-    [
-      "jailed",
+      "risk",
       2
     ],
     [
-      "show",
+      "deaths",
       2
     ],
     [
-      "killer",
+      "said",
       2
     ],
     [
-      "centre",
+      "not",
       2
     ],
     [
-      "say",
+      "dont",
       2
     ],
     [
-      "sarov",
+      "know",
       2
     ],
     [
-      "call",
+      "times",
+      2
+    ],
+    [
+      "closeddoor",
+      2
+    ],
+    [
+      "rescued",
+      2
+    ],
+    [
+      "jet",
       2
     ]
   ],
   "topics": [
     {
-      "name": "what",
+      "name": "after",
+      "count": 6
+    },
+    {
+      "name": "pilot",
       "count": 4
     },
     {
-      "name": "about",
+      "name": "strait",
+      "count": 4
+    },
+    {
+      "name": "hormuz",
       "count": 4
     },
     {
@@ -95,23 +103,11 @@
       "count": 4
     },
     {
-      "name": "man",
+      "name": "testimony",
       "count": 3
     },
     {
-      "name": "woman",
-      "count": 3
-    },
-    {
-      "name": "dexter",
-      "count": 3
-    },
-    {
-      "name": "months",
-      "count": 3
-    },
-    {
-      "name": "nuclear",
+      "name": "john",
       "count": 3
     },
     {
@@ -119,9 +115,13 @@
       "count": 3
     },
     {
-      "name": "with",
+      "name": "f16",
+      "count": 3
+    },
+    {
+      "name": "near",
       "count": 3
     }
   ],
-  "updated_at": "2026-12-04 20:32:10.199231"
+  "updated_at": "2026-12-05 06:56:02.182041"
 }
