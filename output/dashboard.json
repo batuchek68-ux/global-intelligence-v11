@@ -1,75 +1,63 @@
 {
   "keywords": [
     [
-      "after",
-      5
-    ],
-    [
-      "says",
+      "attack",
       4
     ],
     [
-      "chief",
-      3
-    ],
-    [
-      "killed",
-      3
-    ],
-    [
-      "pakistan",
-      3
-    ],
-    [
-      "from",
-      3
-    ],
-    [
-      "can",
-      3
-    ],
-    [
-      "his",
-      3
-    ],
-    [
-      "executes",
-      2
+      "iran",
+      4
     ],
     [
       "fort",
-      2
+      3
     ],
     [
       "hood",
-      2
+      3
     ],
     [
       "firing",
-      2
+      3
     ],
     [
       "squad",
+      3
+    ],
+    [
+      "who",
+      3
+    ],
+    [
+      "why",
+      3
+    ],
+    [
+      "new",
+      3
+    ],
+    [
+      "five",
+      3
+    ],
+    [
+      "floods",
+      3
+    ],
+    [
+      "bbc",
       2
     ],
     [
-      "attacks",
+      "execution",
       2
     ],
     [
-      "two",
+      "says",
       2
     ],
     [
-      "men",
-      2
-    ],
-    [
-      "attack",
-      2
-    ],
-    [
-      "mine",
+      "man",
       2
     ],
     [
@@ -77,51 +65,63 @@
       2
     ],
     [
-      "2026",
+      "what",
+      2
+    ],
+    [
+      "probe",
+      2
+    ],
+    [
+      "after",
+      2
+    ],
+    [
+      "this",
       2
     ]
   ],
   "topics": [
     {
-      "name": "after",
-      "count": 5
-    },
-    {
-      "name": "says",
+      "name": "attack",
       "count": 4
     },
     {
-      "name": "chief",
-      "count": 3
-    },
-    {
-      "name": "killed",
-      "count": 3
-    },
-    {
-      "name": "pakistan",
-      "count": 3
-    },
-    {
-      "name": "from",
-      "count": 3
-    },
-    {
-      "name": "can",
-      "count": 3
-    },
-    {
-      "name": "his",
-      "count": 3
-    },
-    {
-      "name": "executes",
-      "count": 2
+      "name": "iran",
+      "count": 4
     },
     {
       "name": "fort",
-      "count": 2
+      "count": 3
+    },
+    {
+      "name": "hood",
+      "count": 3
+    },
+    {
+      "name": "firing",
+      "count": 3
+    },
+    {
+      "name": "squad",
+      "count": 3
+    },
+    {
+      "name": "who",
+      "count": 3
+    },
+    {
+      "name": "why",
+      "count": 3
+    },
+    {
+      "name": "new",
+      "count": 3
+    },
+    {
+      "name": "five",
+      "count": 3
     }
   ],
-  "updated_at": "2026-12-05 20:08:20.245895"
+  "updated_at": "2026-12-06 06:45:24.781743"
 }
