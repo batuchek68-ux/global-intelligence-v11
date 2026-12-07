@@ -5,79 +5,79 @@
       6
     ],
     [
-      "city",
-      4
-    ],
-    [
       "new",
-      3
-    ],
-    [
-      "after",
-      3
-    ],
-    [
-      "killed",
-      3
-    ],
-    [
-      "one",
-      3
-    ],
-    [
-      "year",
-      3
-    ],
-    [
-      "with",
-      3
-    ],
-    [
-      "can",
-      3
+      6
     ],
     [
       "eisenkot",
-      3
+      5
     ],
     [
       "government",
       3
     ],
     [
-      "man",
+      "from",
+      3
+    ],
+    [
+      "missing",
+      3
+    ],
+    [
+      "malaysia",
+      3
+    ],
+    [
+      "draw",
       2
     ],
     [
-      "funding",
+      "israeli",
       2
     ],
     [
-      "secretary",
+      "watch",
       2
     ],
     [
-      "police",
+      "remain",
       2
     ],
     [
-      "two",
+      "next",
       2
     ],
     [
-      "men",
+      "friendly",
       2
     ],
     [
-      "honour",
+      "fire",
       2
     ],
     [
-      "bondi",
+      "military",
       2
     ],
     [
-      "shooting",
+      "they",
+      2
+    ],
+    [
+      "bomb",
+      2
+    ],
+    [
+      "found",
+      2
+    ],
+    [
+      "more",
+      2
+    ],
+    [
+      "airlines",
       2
     ]
   ],
@@ -87,41 +87,41 @@
       "count": 6
     },
     {
-      "name": "city",
-      "count": 4
-    },
-    {
       "name": "new",
-      "count": 3
-    },
-    {
-      "name": "after",
-      "count": 3
-    },
-    {
-      "name": "killed",
-      "count": 3
-    },
-    {
-      "name": "one",
-      "count": 3
-    },
-    {
-      "name": "year",
-      "count": 3
-    },
-    {
-      "name": "with",
-      "count": 3
-    },
-    {
-      "name": "can",
-      "count": 3
+      "count": 6
     },
     {
       "name": "eisenkot",
+      "count": 5
+    },
+    {
+      "name": "government",
       "count": 3
+    },
+    {
+      "name": "from",
+      "count": 3
+    },
+    {
+      "name": "missing",
+      "count": 3
+    },
+    {
+      "name": "malaysia",
+      "count": 3
+    },
+    {
+      "name": "draw",
+      "count": 2
+    },
+    {
+      "name": "israeli",
+      "count": 2
+    },
+    {
+      "name": "watch",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-06 20:08:32.274288"
+  "updated_at": "2026-12-07 07:15:59.429126"
 }
