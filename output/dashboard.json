@@ -2,74 +2,34 @@
   "keywords": [
     [
       "with",
-      7
+      3
+    ],
+    [
+      "rubio",
+      3
+    ],
+    [
+      "over",
+      3
     ],
     [
       "after",
-      7
-    ],
-    [
-      "says",
-      5
-    ],
-    [
-      "houthi",
-      4
-    ],
-    [
-      "man",
-      4
-    ],
-    [
-      "riyadh",
       3
     ],
     [
-      "saudi",
+      "why",
       3
     ],
     [
-      "city",
-      3
-    ],
-    [
-      "win",
-      3
-    ],
-    [
-      "champions",
-      3
-    ],
-    [
-      "league",
-      3
-    ],
-    [
-      "microsoft",
+      "andrew",
       2
     ],
     [
-      "warns",
+      "tate",
       2
     ],
     [
-      "hits",
-      2
-    ],
-    [
-      "say",
-      2
-    ],
-    [
-      "claims",
-      2
-    ],
-    [
-      "millions",
-      2
-    ],
-    [
-      "how",
+      "child",
       2
     ],
     [
@@ -77,51 +37,91 @@
       2
     ],
     [
-      "dies",
+      "been",
+      2
+    ],
+    [
+      "real",
+      2
+    ],
+    [
+      "new",
+      2
+    ],
+    [
+      "attack",
+      2
+    ],
+    [
+      "dead",
+      2
+    ],
+    [
+      "coalition",
+      2
+    ],
+    [
+      "ahead",
+      2
+    ],
+    [
+      "are",
+      2
+    ],
+    [
+      "one",
+      2
+    ],
+    [
+      "will",
+      2
+    ],
+    [
+      "five",
       2
     ]
   ],
   "topics": [
     {
       "name": "with",
-      "count": 7
+      "count": 3
+    },
+    {
+      "name": "rubio",
+      "count": 3
+    },
+    {
+      "name": "over",
+      "count": 3
     },
     {
       "name": "after",
-      "count": 7
-    },
-    {
-      "name": "says",
-      "count": 5
-    },
-    {
-      "name": "houthi",
-      "count": 4
-    },
-    {
-      "name": "man",
-      "count": 4
-    },
-    {
-      "name": "riyadh",
       "count": 3
     },
     {
-      "name": "saudi",
+      "name": "why",
       "count": 3
     },
     {
-      "name": "city",
-      "count": 3
+      "name": "andrew",
+      "count": 2
     },
     {
-      "name": "win",
-      "count": 3
+      "name": "tate",
+      "count": 2
     },
     {
-      "name": "champions",
-      "count": 3
+      "name": "child",
+      "count": 2
+    },
+    {
+      "name": "trumps",
+      "count": 2
+    },
+    {
+      "name": "been",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-09 03:31:01.317375"
+  "updated_at": "2026-12-09 20:18:36.619767"
 }
