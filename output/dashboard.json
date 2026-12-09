@@ -1,47 +1,51 @@
 {
   "keywords": [
     [
-      "after",
-      6
+      "with",
+      7
     ],
     [
-      "how",
+      "after",
+      7
+    ],
+    [
+      "says",
       5
     ],
     [
-      "war",
+      "houthi",
       4
     ],
     [
-      "with",
-      3
-    ],
-    [
       "man",
+      4
+    ],
+    [
+      "riyadh",
       3
     ],
     [
-      "thousands",
+      "saudi",
       3
     ],
     [
-      "ban",
+      "city",
       3
     ],
     [
-      "will",
+      "win",
       3
     ],
     [
-      "china",
+      "champions",
       3
     ],
     [
-      "world",
-      2
+      "league",
+      3
     ],
     [
-      "time",
+      "microsoft",
       2
     ],
     [
@@ -49,79 +53,75 @@
       2
     ],
     [
-      "could",
+      "hits",
       2
     ],
     [
-      "online",
+      "say",
       2
     ],
     [
-      "says",
+      "claims",
       2
     ],
     [
-      "two",
+      "millions",
+      2
+    ],
+    [
+      "how",
+      2
+    ],
+    [
+      "trumps",
       2
     ],
     [
       "dies",
       2
-    ],
-    [
-      "social",
-      2
-    ],
-    [
-      "media",
-      2
-    ],
-    [
-      "being",
-      2
     ]
   ],
   "topics": [
     {
-      "name": "after",
-      "count": 6
+      "name": "with",
+      "count": 7
     },
     {
-      "name": "how",
+      "name": "after",
+      "count": 7
+    },
+    {
+      "name": "says",
       "count": 5
     },
     {
-      "name": "war",
+      "name": "houthi",
       "count": 4
     },
     {
-      "name": "with",
-      "count": 3
-    },
-    {
       "name": "man",
+      "count": 4
+    },
+    {
+      "name": "riyadh",
       "count": 3
     },
     {
-      "name": "thousands",
+      "name": "saudi",
       "count": 3
     },
     {
-      "name": "ban",
+      "name": "city",
       "count": 3
     },
     {
-      "name": "will",
+      "name": "win",
       "count": 3
     },
     {
-      "name": "china",
+      "name": "champions",
       "count": 3
-    },
-    {
-      "name": "world",
-      "count": 2
     }
   ],
-  "updated_at": "2026-12-08 17:55:41.986194"
+  "updated_at": "2026-12-09 03:31:01.317375"
 }
