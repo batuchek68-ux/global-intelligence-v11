@@ -1,19 +1,39 @@
 {
   "keywords": [
     [
-      "with",
+      "new",
+      4
+    ],
+    [
+      "says",
+      4
+    ],
+    [
+      "this",
+      4
+    ],
+    [
+      "record",
       3
     ],
     [
-      "rubio",
+      "government",
       3
     ],
     [
-      "over",
+      "eisenkot",
       3
     ],
     [
-      "after",
+      "netanyahu",
+      3
+    ],
+    [
+      "2027",
+      3
+    ],
+    [
+      "office",
       3
     ],
     [
@@ -21,107 +41,87 @@
       3
     ],
     [
-      "andrew",
-      2
-    ],
-    [
-      "tate",
-      2
-    ],
-    [
-      "child",
-      2
-    ],
-    [
-      "trumps",
-      2
-    ],
-    [
-      "been",
-      2
-    ],
-    [
-      "real",
-      2
-    ],
-    [
-      "new",
-      2
-    ],
-    [
-      "attack",
-      2
-    ],
-    [
-      "dead",
-      2
-    ],
-    [
-      "coalition",
-      2
-    ],
-    [
-      "ahead",
-      2
-    ],
-    [
       "are",
+      3
+    ],
+    [
+      "what",
+      3
+    ],
+    [
+      "russia",
+      3
+    ],
+    [
+      "from",
       2
     ],
     [
-      "one",
+      "after",
       2
     ],
     [
-      "will",
+      "migrant",
       2
     ],
     [
-      "five",
+      "hit",
+      2
+    ],
+    [
+      "israeli",
+      2
+    ],
+    [
+      "parliament",
+      2
+    ],
+    [
+      "with",
       2
     ]
   ],
   "topics": [
     {
-      "name": "with",
+      "name": "new",
+      "count": 4
+    },
+    {
+      "name": "says",
+      "count": 4
+    },
+    {
+      "name": "this",
+      "count": 4
+    },
+    {
+      "name": "record",
       "count": 3
     },
     {
-      "name": "rubio",
+      "name": "government",
       "count": 3
     },
     {
-      "name": "over",
+      "name": "eisenkot",
       "count": 3
     },
     {
-      "name": "after",
+      "name": "netanyahu",
+      "count": 3
+    },
+    {
+      "name": "2027",
+      "count": 3
+    },
+    {
+      "name": "office",
       "count": 3
     },
     {
       "name": "why",
       "count": 3
-    },
-    {
-      "name": "andrew",
-      "count": 2
-    },
-    {
-      "name": "tate",
-      "count": 2
-    },
-    {
-      "name": "child",
-      "count": 2
-    },
-    {
-      "name": "trumps",
-      "count": 2
-    },
-    {
-      "name": "been",
-      "count": 2
     }
   ],
-  "updated_at": "2026-12-09 20:18:36.619767"
+  "updated_at": "2026-12-10 13:52:52.833730"
 }
