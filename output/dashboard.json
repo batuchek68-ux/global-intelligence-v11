@@ -1,51 +1,59 @@
 {
   "keywords": [
     [
-      "over",
+      "says",
       5
     ],
     [
-      "from",
+      "how",
+      5
+    ],
+    [
+      "over",
       4
     ],
     [
       "after",
+      4
+    ],
+    [
+      "from",
       3
     ],
     [
-      "who",
+      "christmas",
       3
     ],
     [
-      "blast",
+      "india",
+      3
+    ],
+    [
+      "will",
       2
     ],
     [
-      "serbia",
+      "last",
       2
     ],
     [
-      "more",
+      "day",
       2
     ],
     [
-      "than",
+      "your",
       2
     ],
     [
-      "bbc",
+      "far",
       2
     ],
     [
-      "burnhams",
+      "hunt",
       2
     ],
     [
-      "manchester",
-      2
-    ],
-    [
-      "city",
+      "back",
       2
     ],
     [
@@ -53,75 +61,67 @@
       2
     ],
     [
-      "much",
+      "with",
       2
     ],
     [
-      "strictly",
+      "family",
       2
     ],
     [
-      "says",
+      "why",
       2
     ],
     [
-      "boss",
+      "what",
       2
     ],
     [
-      "killed",
-      2
-    ],
-    [
-      "her",
-      2
-    ],
-    [
-      "years",
+      "trump",
       2
     ]
   ],
   "topics": [
     {
-      "name": "over",
+      "name": "says",
       "count": 5
     },
     {
-      "name": "from",
+      "name": "how",
+      "count": 5
+    },
+    {
+      "name": "over",
       "count": 4
     },
     {
       "name": "after",
+      "count": 4
+    },
+    {
+      "name": "from",
       "count": 3
     },
     {
-      "name": "who",
+      "name": "christmas",
       "count": 3
     },
     {
-      "name": "blast",
+      "name": "india",
+      "count": 3
+    },
+    {
+      "name": "will",
       "count": 2
     },
     {
-      "name": "serbia",
+      "name": "last",
       "count": 2
     },
     {
-      "name": "more",
-      "count": 2
-    },
-    {
-      "name": "than",
-      "count": 2
-    },
-    {
-      "name": "bbc",
-      "count": 2
-    },
-    {
-      "name": "burnhams",
+      "name": "day",
       "count": 2
     }
   ],
-  "updated_at": "2026-12-12 21:50:59.015716"
+  "updated_at": "2026-12-13 12:38:49.760496"
 }
