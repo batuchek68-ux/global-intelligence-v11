@@ -1,31 +1,47 @@
 {
   "keywords": [
     [
-      "says",
-      5
+      "after",
+      9
+    ],
+    [
+      "bbc",
+      3
+    ],
+    [
+      "could",
+      3
+    ],
+    [
+      "out",
+      3
+    ],
+    [
+      "g20",
+      3
+    ],
+    [
+      "china",
+      3
+    ],
+    [
+      "earthquake",
+      3
     ],
     [
       "how",
-      5
-    ],
-    [
-      "over",
-      4
-    ],
-    [
-      "after",
-      4
-    ],
-    [
-      "from",
       3
     ],
     [
-      "christmas",
+      "year",
       3
     ],
     [
-      "india",
+      "bondi",
+      3
+    ],
+    [
+      "not",
       3
     ],
     [
@@ -33,95 +49,79 @@
       2
     ],
     [
-      "last",
+      "call",
       2
     ],
     [
-      "day",
+      "putin",
       2
     ],
     [
-      "your",
+      "survivors",
       2
     ],
     [
-      "far",
+      "kills",
       2
     ],
     [
-      "hunt",
+      "search",
       2
     ],
     [
-      "back",
+      "says",
       2
     ],
     [
-      "are",
+      "from",
       2
     ],
     [
-      "with",
-      2
-    ],
-    [
-      "family",
-      2
-    ],
-    [
-      "why",
-      2
-    ],
-    [
-      "what",
-      2
-    ],
-    [
-      "trump",
+      "shooting",
       2
     ]
   ],
   "topics": [
     {
-      "name": "says",
-      "count": 5
+      "name": "after",
+      "count": 9
+    },
+    {
+      "name": "bbc",
+      "count": 3
+    },
+    {
+      "name": "could",
+      "count": 3
+    },
+    {
+      "name": "out",
+      "count": 3
+    },
+    {
+      "name": "g20",
+      "count": 3
+    },
+    {
+      "name": "china",
+      "count": 3
+    },
+    {
+      "name": "earthquake",
+      "count": 3
     },
     {
       "name": "how",
-      "count": 5
-    },
-    {
-      "name": "over",
-      "count": 4
-    },
-    {
-      "name": "after",
-      "count": 4
-    },
-    {
-      "name": "from",
       "count": 3
     },
     {
-      "name": "christmas",
+      "name": "year",
       "count": 3
     },
     {
-      "name": "india",
+      "name": "bondi",
       "count": 3
-    },
-    {
-      "name": "will",
-      "count": 2
-    },
-    {
-      "name": "last",
-      "count": 2
-    },
-    {
-      "name": "day",
-      "count": 2
     }
   ],
-  "updated_at": "2026-12-13 12:38:49.760496"
+  "updated_at": "2026-12-14 07:31:28.371550"
 }
