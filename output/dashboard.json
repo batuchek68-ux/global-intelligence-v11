@@ -1,43 +1,35 @@
 {
   "keywords": [
     [
-      "after",
-      9
-    ],
-    [
-      "bbc",
-      3
-    ],
-    [
-      "could",
-      3
-    ],
-    [
-      "out",
-      3
-    ],
-    [
       "g20",
+      6
+    ],
+    [
+      "after",
+      5
+    ],
+    [
+      "over",
+      4
+    ],
+    [
+      "ukraine",
+      4
+    ],
+    [
+      "with",
+      4
+    ],
+    [
+      "says",
       3
     ],
     [
-      "china",
+      "war",
       3
     ],
     [
-      "earthquake",
-      3
-    ],
-    [
-      "how",
-      3
-    ],
-    [
-      "year",
-      3
-    ],
-    [
-      "bondi",
+      "putin",
       3
     ],
     [
@@ -45,83 +37,91 @@
       3
     ],
     [
+      "first",
+      3
+    ],
+    [
       "will",
+      3
+    ],
+    [
+      "colombia",
+      3
+    ],
+    [
+      "key",
       2
     ],
     [
-      "call",
+      "burnham",
       2
     ],
     [
-      "putin",
+      "trump",
       2
     ],
     [
-      "survivors",
+      "some",
       2
     ],
     [
-      "kills",
+      "gisle",
       2
     ],
     [
-      "search",
+      "tells",
       2
     ],
     [
-      "says",
+      "joanne",
       2
     ],
     [
-      "from",
-      2
-    ],
-    [
-      "shooting",
+      "young",
       2
     ]
   ],
   "topics": [
     {
-      "name": "after",
-      "count": 9
-    },
-    {
-      "name": "bbc",
-      "count": 3
-    },
-    {
-      "name": "could",
-      "count": 3
-    },
-    {
-      "name": "out",
-      "count": 3
-    },
-    {
       "name": "g20",
+      "count": 6
+    },
+    {
+      "name": "after",
+      "count": 5
+    },
+    {
+      "name": "over",
+      "count": 4
+    },
+    {
+      "name": "ukraine",
+      "count": 4
+    },
+    {
+      "name": "with",
+      "count": 4
+    },
+    {
+      "name": "says",
       "count": 3
     },
     {
-      "name": "china",
+      "name": "war",
       "count": 3
     },
     {
-      "name": "earthquake",
+      "name": "putin",
       "count": 3
     },
     {
-      "name": "how",
+      "name": "not",
       "count": 3
     },
     {
-      "name": "year",
-      "count": 3
-    },
-    {
-      "name": "bondi",
+      "name": "first",
       "count": 3
     }
   ],
-  "updated_at": "2026-12-14 07:31:28.371550"
+  "updated_at": "2026-12-15 09:49:35.982215"
 }
