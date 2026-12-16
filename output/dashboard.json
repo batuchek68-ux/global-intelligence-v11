@@ -1,19 +1,15 @@
 {
   "keywords": [
     [
-      "g20",
-      6
-    ],
-    [
-      "after",
+      "over",
       5
     ],
     [
-      "over",
+      "trump",
       4
     ],
     [
-      "ukraine",
+      "g20",
       4
     ],
     [
@@ -21,7 +17,27 @@
       4
     ],
     [
-      "says",
+      "after",
+      3
+    ],
+    [
+      "deal",
+      3
+    ],
+    [
+      "bbc",
+      3
+    ],
+    [
+      "charged",
+      3
+    ],
+    [
+      "they",
+      3
+    ],
+    [
+      "how",
       3
     ],
     [
@@ -29,73 +45,53 @@
       3
     ],
     [
-      "putin",
-      3
-    ],
-    [
-      "not",
-      3
-    ],
-    [
-      "first",
-      3
-    ],
-    [
-      "will",
-      3
-    ],
-    [
-      "colombia",
-      3
-    ],
-    [
-      "key",
+      "faces",
       2
     ],
     [
-      "burnham",
+      "new",
       2
     ],
     [
-      "trump",
+      "claims",
       2
     ],
     [
-      "some",
+      "inquiry",
       2
     ],
     [
-      "gisle",
+      "summit",
       2
     ],
     [
-      "tells",
+      "agent",
       2
     ],
     [
-      "joanne",
+      "murder",
       2
     ],
     [
-      "young",
+      "alex",
+      2
+    ],
+    [
+      "pretti",
       2
     ]
   ],
   "topics": [
     {
-      "name": "g20",
-      "count": 6
-    },
-    {
-      "name": "after",
+      "name": "over",
       "count": 5
     },
     {
-      "name": "over",
+      "name": "trump",
       "count": 4
     },
     {
-      "name": "ukraine",
+      "name": "g20",
       "count": 4
     },
     {
@@ -103,25 +99,29 @@
       "count": 4
     },
     {
-      "name": "says",
+      "name": "after",
       "count": 3
     },
     {
-      "name": "war",
+      "name": "deal",
       "count": 3
     },
     {
-      "name": "putin",
+      "name": "bbc",
       "count": 3
     },
     {
-      "name": "not",
+      "name": "charged",
       "count": 3
     },
     {
-      "name": "first",
+      "name": "they",
+      "count": 3
+    },
+    {
+      "name": "how",
       "count": 3
     }
   ],
-  "updated_at": "2026-12-15 09:49:35.982215"
+  "updated_at": "2026-12-16 05:44:48.015238"
 }
