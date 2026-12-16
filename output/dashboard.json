@@ -1,15 +1,31 @@
 {
   "keywords": [
     [
-      "how",
-      6
-    ],
-    [
       "new",
-      5
+      8
     ],
     [
       "bbc",
+      7
+    ],
+    [
+      "israeli",
+      6
+    ],
+    [
+      "gaza",
+      5
+    ],
+    [
+      "fee",
+      4
+    ],
+    [
+      "peacekeepers",
+      4
+    ],
+    [
+      "how",
       4
     ],
     [
@@ -17,19 +33,15 @@
       4
     ],
     [
-      "from",
-      4
-    ],
-    [
-      "israeli",
-      4
-    ],
-    [
-      "who",
+      "licence",
       3
     ],
     [
-      "attacks",
+      "plan",
+      3
+    ],
+    [
+      "four",
       3
     ],
     [
@@ -37,61 +49,65 @@
       3
     ],
     [
-      "leaders",
+      "says",
       3
     ],
     [
-      "fee",
+      "from",
+      3
+    ],
+    [
+      "over",
+      3
+    ],
+    [
+      "what",
       2
     ],
     [
-      "years",
+      "funding",
       2
     ],
     [
-      "tommy",
+      "back",
       2
     ],
     [
-      "robinson",
+      "who",
       2
     ],
     [
-      "suspended",
-      2
-    ],
-    [
-      "behind",
-      2
-    ],
-    [
-      "west",
-      2
-    ],
-    [
-      "bank",
-      2
-    ],
-    [
-      "israel",
-      2
-    ],
-    [
-      "politics",
+      "killed",
       2
     ]
   ],
   "topics": [
     {
-      "name": "how",
-      "count": 6
-    },
-    {
       "name": "new",
-      "count": 5
+      "count": 8
     },
     {
       "name": "bbc",
+      "count": 7
+    },
+    {
+      "name": "israeli",
+      "count": 6
+    },
+    {
+      "name": "gaza",
+      "count": 5
+    },
+    {
+      "name": "fee",
+      "count": 4
+    },
+    {
+      "name": "peacekeepers",
+      "count": 4
+    },
+    {
+      "name": "how",
       "count": 4
     },
     {
@@ -99,29 +115,13 @@
       "count": 4
     },
     {
-      "name": "from",
-      "count": 4
-    },
-    {
-      "name": "israeli",
-      "count": 4
-    },
-    {
-      "name": "who",
+      "name": "licence",
       "count": 3
     },
     {
-      "name": "attacks",
-      "count": 3
-    },
-    {
-      "name": "syria",
-      "count": 3
-    },
-    {
-      "name": "leaders",
+      "name": "plan",
       "count": 3
     }
   ],
-  "updated_at": "2026-12-16 16:54:26.877819"
+  "updated_at": "2026-12-16 23:52:35.926101"
 }
