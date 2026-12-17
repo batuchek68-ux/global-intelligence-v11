@@ -2,126 +2,126 @@
   "keywords": [
     [
       "new",
-      8
-    ],
-    [
-      "bbc",
       7
     ],
     [
-      "israeli",
+      "bbc",
       6
     ],
     [
-      "gaza",
+      "fee",
       5
     ],
     [
-      "fee",
-      4
+      "over",
+      5
     ],
     [
-      "peacekeepers",
+      "will",
+      5
+    ],
+    [
+      "licence",
       4
     ],
     [
       "how",
-      4
+      3
     ],
     [
-      "will",
-      4
-    ],
-    [
-      "licence",
+      "attack",
       3
     ],
     [
       "plan",
-      3
+      2
     ],
     [
-      "four",
-      3
+      "power",
+      2
     ],
     [
-      "syria",
-      3
+      "year",
+      2
     ],
     [
       "says",
-      3
-    ],
-    [
-      "from",
-      3
-    ],
-    [
-      "over",
-      3
-    ],
-    [
-      "what",
       2
     ],
     [
-      "funding",
+      "was",
       2
     ],
     [
-      "back",
+      "with",
       2
     ],
     [
-      "who",
+      "files",
       2
     ],
     [
-      "killed",
+      "people",
+      2
+    ],
+    [
+      "nvidia",
+      2
+    ],
+    [
+      "set",
+      2
+    ],
+    [
+      "pay",
+      2
+    ],
+    [
+      "much",
       2
     ]
   ],
   "topics": [
     {
       "name": "new",
-      "count": 8
-    },
-    {
-      "name": "bbc",
       "count": 7
     },
     {
-      "name": "israeli",
+      "name": "bbc",
       "count": 6
     },
     {
-      "name": "gaza",
+      "name": "fee",
       "count": 5
     },
     {
-      "name": "fee",
-      "count": 4
+      "name": "over",
+      "count": 5
     },
     {
-      "name": "peacekeepers",
+      "name": "will",
+      "count": 5
+    },
+    {
+      "name": "licence",
       "count": 4
     },
     {
       "name": "how",
-      "count": 4
+      "count": 3
     },
     {
-      "name": "will",
-      "count": 4
-    },
-    {
-      "name": "licence",
+      "name": "attack",
       "count": 3
     },
     {
       "name": "plan",
-      "count": 3
+      "count": 2
+    },
+    {
+      "name": "power",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-16 23:52:35.926101"
+  "updated_at": "2026-12-17 05:16:46.969618"
 }
