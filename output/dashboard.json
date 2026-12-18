@@ -1,35 +1,27 @@
 {
   "keywords": [
     [
-      "new",
+      "says",
+      5
+    ],
+    [
+      "what",
       4
     ],
     [
       "trump",
-      4
-    ],
-    [
-      "how",
-      4
-    ],
-    [
-      "house",
       3
     ],
     [
-      "lords",
+      "veto",
       3
     ],
     [
-      "epstein",
+      "ukraine",
       3
     ],
     [
-      "files",
-      3
-    ],
-    [
-      "congress",
+      "why",
       3
     ],
     [
@@ -37,39 +29,19 @@
       3
     ],
     [
-      "what",
+      "how",
       3
     ],
     [
-      "justice",
+      "that",
       3
     ],
     [
-      "with",
+      "from",
       3
     ],
     [
-      "plan",
-      2
-    ],
-    [
-      "seeks",
-      2
-    ],
-    [
-      "details",
-      2
-    ],
-    [
-      "whats",
-      2
-    ],
-    [
-      "prime",
-      2
-    ],
-    [
-      "bill",
+      "was",
       2
     ],
     [
@@ -77,41 +49,61 @@
       2
     ],
     [
-      "veto",
+      "congress",
+      2
+    ],
+    [
+      "overrides",
+      2
+    ],
+    [
+      "epstein",
+      2
+    ],
+    [
+      "files",
+      2
+    ],
+    [
+      "strikes",
+      2
+    ],
+    [
+      "bridge",
+      2
+    ],
+    [
+      "crimea",
+      2
+    ],
+    [
+      "stop",
       2
     ]
   ],
   "topics": [
     {
-      "name": "new",
+      "name": "says",
+      "count": 5
+    },
+    {
+      "name": "what",
       "count": 4
     },
     {
       "name": "trump",
-      "count": 4
-    },
-    {
-      "name": "how",
-      "count": 4
-    },
-    {
-      "name": "house",
       "count": 3
     },
     {
-      "name": "lords",
+      "name": "veto",
       "count": 3
     },
     {
-      "name": "epstein",
+      "name": "ukraine",
       "count": 3
     },
     {
-      "name": "files",
-      "count": 3
-    },
-    {
-      "name": "congress",
+      "name": "why",
       "count": 3
     },
     {
@@ -119,9 +111,17 @@
       "count": 3
     },
     {
-      "name": "what",
+      "name": "how",
+      "count": 3
+    },
+    {
+      "name": "that",
+      "count": 3
+    },
+    {
+      "name": "from",
       "count": 3
     }
   ],
-  "updated_at": "2026-12-18 04:43:48.454781"
+  "updated_at": "2026-12-18 12:17:10.084723"
 }
