@@ -1,31 +1,23 @@
 {
   "keywords": [
     [
-      "why",
-      6
-    ],
-    [
-      "house",
+      "new",
       4
-    ],
-    [
-      "plan",
-      4
-    ],
-    [
-      "what",
-      4
-    ],
-    [
-      "has",
-      4
-    ],
-    [
-      "lords",
-      3
     ],
     [
       "trump",
+      4
+    ],
+    [
+      "how",
+      4
+    ],
+    [
+      "house",
+      3
+    ],
+    [
+      "lords",
       3
     ],
     [
@@ -33,81 +25,81 @@
       3
     ],
     [
-      "how",
+      "files",
       3
     ],
     [
-      "been",
+      "congress",
       3
-    ],
-    [
-      "its",
-      3
-    ],
-    [
-      "israeli",
-      3
-    ],
-    [
-      "burnhams",
-      2
-    ],
-    [
-      "10year",
-      2
-    ],
-    [
-      "palace",
-      2
     ],
     [
       "iran",
+      3
+    ],
+    [
+      "what",
+      3
+    ],
+    [
+      "justice",
+      3
+    ],
+    [
+      "with",
+      3
+    ],
+    [
+      "plan",
       2
     ],
     [
-      "report",
+      "seeks",
       2
     ],
     [
-      "christmas",
+      "details",
       2
     ],
     [
-      "parties",
+      "whats",
       2
     ],
     [
-      "from",
+      "prime",
+      2
+    ],
+    [
+      "bill",
+      2
+    ],
+    [
+      "after",
+      2
+    ],
+    [
+      "veto",
       2
     ]
   ],
   "topics": [
     {
-      "name": "why",
-      "count": 6
-    },
-    {
-      "name": "house",
+      "name": "new",
       "count": 4
-    },
-    {
-      "name": "plan",
-      "count": 4
-    },
-    {
-      "name": "what",
-      "count": 4
-    },
-    {
-      "name": "has",
-      "count": 4
-    },
-    {
-      "name": "lords",
-      "count": 3
     },
     {
       "name": "trump",
+      "count": 4
+    },
+    {
+      "name": "how",
+      "count": 4
+    },
+    {
+      "name": "house",
+      "count": 3
+    },
+    {
+      "name": "lords",
       "count": 3
     },
     {
@@ -115,13 +107,21 @@
       "count": 3
     },
     {
-      "name": "how",
+      "name": "files",
       "count": 3
     },
     {
-      "name": "been",
+      "name": "congress",
+      "count": 3
+    },
+    {
+      "name": "iran",
+      "count": 3
+    },
+    {
+      "name": "what",
       "count": 3
     }
   ],
-  "updated_at": "2026-12-17 21:54:35.226061"
+  "updated_at": "2026-12-18 04:43:48.454781"
 }
