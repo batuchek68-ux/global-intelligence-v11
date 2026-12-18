@@ -1,39 +1,11 @@
 {
   "keywords": [
     [
-      "says",
-      5
-    ],
-    [
-      "what",
+      "after",
       4
     ],
     [
-      "trump",
-      3
-    ],
-    [
-      "veto",
-      3
-    ],
-    [
-      "ukraine",
-      3
-    ],
-    [
-      "why",
-      3
-    ],
-    [
-      "iran",
-      3
-    ],
-    [
-      "how",
-      3
-    ],
-    [
-      "that",
+      "lords",
       3
     ],
     [
@@ -41,73 +13,93 @@
       3
     ],
     [
+      "with",
+      3
+    ],
+    [
+      "who",
+      3
+    ],
+    [
+      "how",
+      3
+    ],
+    [
+      "israeli",
+      3
+    ],
+    [
+      "gaza",
+      3
+    ],
+    [
+      "says",
+      2
+    ],
+    [
+      "burnham",
+      2
+    ],
+    [
+      "scrap",
+      2
+    ],
+    [
+      "over",
+      2
+    ],
+    [
+      "national",
+      2
+    ],
+    [
       "was",
       2
     ],
     [
-      "after",
+      "trump",
       2
     ],
     [
-      "congress",
+      "russian",
       2
     ],
     [
-      "overrides",
+      "abused",
       2
     ],
     [
-      "epstein",
+      "films",
       2
     ],
     [
-      "files",
+      "this",
       2
     ],
     [
-      "strikes",
-      2
-    ],
-    [
-      "bridge",
-      2
-    ],
-    [
-      "crimea",
-      2
-    ],
-    [
-      "stop",
+      "years",
       2
     ]
   ],
   "topics": [
     {
-      "name": "says",
-      "count": 5
-    },
-    {
-      "name": "what",
+      "name": "after",
       "count": 4
     },
     {
-      "name": "trump",
+      "name": "lords",
       "count": 3
     },
     {
-      "name": "veto",
+      "name": "from",
       "count": 3
     },
     {
-      "name": "ukraine",
+      "name": "with",
       "count": 3
     },
     {
-      "name": "why",
-      "count": 3
-    },
-    {
-      "name": "iran",
+      "name": "who",
       "count": 3
     },
     {
@@ -115,13 +107,21 @@
       "count": 3
     },
     {
-      "name": "that",
+      "name": "israeli",
       "count": 3
     },
     {
-      "name": "from",
+      "name": "gaza",
       "count": 3
+    },
+    {
+      "name": "says",
+      "count": 2
+    },
+    {
+      "name": "burnham",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-18 12:17:10.084723"
+  "updated_at": "2026-12-18 21:44:13.547536"
 }
