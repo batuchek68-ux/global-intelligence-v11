@@ -2,26 +2,10 @@
   "keywords": [
     [
       "after",
-      6
+      5
     ],
     [
-      "says",
-      4
-    ],
-    [
-      "three",
-      3
-    ],
-    [
-      "was",
-      3
-    ],
-    [
-      "years",
-      3
-    ],
-    [
-      "out",
+      "you",
       3
     ],
     [
@@ -33,7 +17,11 @@
       3
     ],
     [
-      "west",
+      "why",
+      3
+    ],
+    [
+      "gaza",
       3
     ],
     [
@@ -41,27 +29,15 @@
       3
     ],
     [
-      "peacekeepers",
-      3
-    ],
-    [
-      "exit",
-      3
-    ],
-    [
       "israel",
       3
     ],
     [
-      "over",
-      3
-    ],
-    [
-      "russia",
+      "three",
       2
     ],
     [
-      "car",
+      "says",
       2
     ],
     [
@@ -73,37 +49,45 @@
       2
     ],
     [
-      "bbc",
+      "was",
+      2
+    ],
+    [
+      "car",
       2
     ],
     [
       "your",
+      2
+    ],
+    [
+      "bbc",
+      2
+    ],
+    [
+      "years",
+      2
+    ],
+    [
+      "how",
+      2
+    ],
+    [
+      "out",
+      2
+    ],
+    [
+      "child",
       2
     ]
   ],
   "topics": [
     {
       "name": "after",
-      "count": 6
+      "count": 5
     },
     {
-      "name": "says",
-      "count": 4
-    },
-    {
-      "name": "three",
-      "count": 3
-    },
-    {
-      "name": "was",
-      "count": 3
-    },
-    {
-      "name": "years",
-      "count": 3
-    },
-    {
-      "name": "out",
+      "name": "you",
       "count": 3
     },
     {
@@ -115,13 +99,29 @@
       "count": 3
     },
     {
-      "name": "west",
+      "name": "why",
+      "count": 3
+    },
+    {
+      "name": "gaza",
       "count": 3
     },
     {
       "name": "strike",
       "count": 3
+    },
+    {
+      "name": "israel",
+      "count": 3
+    },
+    {
+      "name": "three",
+      "count": 2
+    },
+    {
+      "name": "says",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-19 16:47:06.398326"
+  "updated_at": "2026-12-19 21:01:17.895787"
 }
