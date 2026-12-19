@@ -1,127 +1,127 @@
 {
   "keywords": [
     [
+      "new",
+      6
+    ],
+    [
+      "years",
+      5
+    ],
+    [
       "after",
       4
     ],
     [
-      "lords",
-      3
-    ],
-    [
-      "from",
-      3
-    ],
-    [
       "with",
-      3
-    ],
-    [
-      "who",
-      3
+      4
     ],
     [
       "how",
+      4
+    ],
+    [
+      "luigi",
       3
     ],
     [
-      "israeli",
+      "mangione",
       3
     ],
     [
-      "gaza",
+      "sentenced",
       3
+    ],
+    [
+      "more",
+      3
+    ],
+    [
+      "killing",
+      3
+    ],
+    [
+      "than",
+      2
+    ],
+    [
+      "prison",
+      2
+    ],
+    [
+      "ceo",
+      2
+    ],
+    [
+      "testimony",
+      2
     ],
     [
       "says",
       2
     ],
     [
-      "burnham",
+      "but",
       2
     ],
     [
-      "scrap",
+      "three",
       2
     ],
     [
-      "over",
+      "law",
       2
     ],
     [
-      "national",
+      "legal",
       2
     ],
     [
-      "was",
-      2
-    ],
-    [
-      "trump",
-      2
-    ],
-    [
-      "russian",
-      2
-    ],
-    [
-      "abused",
-      2
-    ],
-    [
-      "films",
-      2
-    ],
-    [
-      "this",
-      2
-    ],
-    [
-      "years",
+      "hit",
       2
     ]
   ],
   "topics": [
     {
+      "name": "new",
+      "count": 6
+    },
+    {
+      "name": "years",
+      "count": 5
+    },
+    {
       "name": "after",
       "count": 4
     },
     {
-      "name": "lords",
-      "count": 3
-    },
-    {
-      "name": "from",
-      "count": 3
-    },
-    {
       "name": "with",
-      "count": 3
-    },
-    {
-      "name": "who",
-      "count": 3
+      "count": 4
     },
     {
       "name": "how",
+      "count": 4
+    },
+    {
+      "name": "luigi",
       "count": 3
     },
     {
-      "name": "israeli",
+      "name": "mangione",
       "count": 3
     },
     {
-      "name": "gaza",
+      "name": "sentenced",
       "count": 3
     },
     {
-      "name": "says",
-      "count": 2
+      "name": "more",
+      "count": 3
     },
     {
-      "name": "burnham",
-      "count": 2
+      "name": "killing",
+      "count": 3
     }
   ],
-  "updated_at": "2026-12-18 21:44:13.547536"
+  "updated_at": "2026-12-19 04:35:57.481238"
 }
