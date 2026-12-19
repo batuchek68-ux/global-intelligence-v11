@@ -1,15 +1,19 @@
 {
   "keywords": [
     [
-      "israel",
-      4
+      "after",
+      6
     ],
     [
       "says",
+      4
+    ],
+    [
+      "three",
       3
     ],
     [
-      "more",
+      "was",
       3
     ],
     [
@@ -17,15 +21,15 @@
       3
     ],
     [
-      "over",
+      "out",
       3
     ],
     [
-      "new",
+      "christmas",
       3
     ],
     [
-      "occupied",
+      "killed",
       3
     ],
     [
@@ -33,15 +37,35 @@
       3
     ],
     [
-      "bank",
+      "strike",
       3
     ],
     [
-      "after",
+      "peacekeepers",
+      3
+    ],
+    [
+      "exit",
+      3
+    ],
+    [
+      "israel",
+      3
+    ],
+    [
+      "over",
+      3
+    ],
+    [
+      "russia",
       2
     ],
     [
-      "investigation",
+      "car",
+      2
+    ],
+    [
+      "are",
       2
     ],
     [
@@ -49,49 +73,29 @@
       2
     ],
     [
-      "luigi",
+      "bbc",
       2
     ],
     [
-      "three",
-      2
-    ],
-    [
-      "dead",
-      2
-    ],
-    [
-      "house",
-      2
-    ],
-    [
-      "how",
-      2
-    ],
-    [
-      "friend",
-      2
-    ],
-    [
-      "christmas",
-      2
-    ],
-    [
-      "with",
+      "your",
       2
     ]
   ],
   "topics": [
     {
-      "name": "israel",
-      "count": 4
+      "name": "after",
+      "count": 6
     },
     {
       "name": "says",
+      "count": 4
+    },
+    {
+      "name": "three",
       "count": 3
     },
     {
-      "name": "more",
+      "name": "was",
       "count": 3
     },
     {
@@ -99,15 +103,15 @@
       "count": 3
     },
     {
-      "name": "over",
+      "name": "out",
       "count": 3
     },
     {
-      "name": "new",
+      "name": "christmas",
       "count": 3
     },
     {
-      "name": "occupied",
+      "name": "killed",
       "count": 3
     },
     {
@@ -115,13 +119,9 @@
       "count": 3
     },
     {
-      "name": "bank",
+      "name": "strike",
       "count": 3
-    },
-    {
-      "name": "after",
-      "count": 2
     }
   ],
-  "updated_at": "2026-12-19 11:43:16.570795"
+  "updated_at": "2026-12-19 16:47:06.398326"
 }
