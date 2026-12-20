@@ -1,15 +1,31 @@
 {
   "keywords": [
     [
+      "after",
+      7
+    ],
+    [
       "says",
       5
     ],
     [
-      "attacks",
+      "over",
       4
     ],
     [
-      "over",
+      "israeli",
+      4
+    ],
+    [
+      "gaza",
+      4
+    ],
+    [
+      "hezbollah",
+      3
+    ],
+    [
+      "beirut",
       3
     ],
     [
@@ -17,35 +33,31 @@
       3
     ],
     [
-      "after",
+      "calls",
       3
     ],
     [
-      "will",
+      "during",
       3
     ],
     [
-      "why",
+      "new",
       3
     ],
     [
-      "gaza",
+      "shooting",
       3
     ],
     [
-      "trump",
+      "eisenkot",
       3
     ],
     [
-      "hezbollah",
+      "mass",
       2
     ],
     [
       "protest",
-      2
-    ],
-    [
-      "beirut",
       2
     ],
     [
@@ -61,37 +73,41 @@
       2
     ],
     [
+      "must",
+      2
+    ],
+    [
       "family",
-      2
-    ],
-    [
-      "bridge",
-      2
-    ],
-    [
-      "ukraine",
-      2
-    ],
-    [
-      "calls",
-      2
-    ],
-    [
-      "during",
       2
     ]
   ],
   "topics": [
     {
+      "name": "after",
+      "count": 7
+    },
+    {
       "name": "says",
       "count": 5
     },
     {
-      "name": "attacks",
+      "name": "over",
       "count": 4
     },
     {
-      "name": "over",
+      "name": "israeli",
+      "count": 4
+    },
+    {
+      "name": "gaza",
+      "count": 4
+    },
+    {
+      "name": "hezbollah",
+      "count": 3
+    },
+    {
+      "name": "beirut",
       "count": 3
     },
     {
@@ -99,29 +115,13 @@
       "count": 3
     },
     {
-      "name": "after",
+      "name": "calls",
       "count": 3
     },
     {
-      "name": "will",
+      "name": "during",
       "count": 3
-    },
-    {
-      "name": "why",
-      "count": 3
-    },
-    {
-      "name": "gaza",
-      "count": 3
-    },
-    {
-      "name": "trump",
-      "count": 3
-    },
-    {
-      "name": "hezbollah",
-      "count": 2
     }
   ],
-  "updated_at": "2026-12-20 17:03:02.004074"
+  "updated_at": "2026-12-20 21:18:16.531199"
 }

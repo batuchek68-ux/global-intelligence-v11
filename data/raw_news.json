@@ -25,13 +25,18 @@
     "source": "https://feeds.bbci.co.uk/news/rss.xml"
   },
   {
-    "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-    "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+    "title": "Snow is on the way - but will it last until Christmas?",
+    "summary": "Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself",
     "source": "https://feeds.bbci.co.uk/news/rss.xml"
   },
   {
-    "title": "Snow is on the way - but will it last until Christmas?",
-    "summary": "Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself",
+    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+    "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+    "source": "https://feeds.bbci.co.uk/news/rss.xml"
+  },
+  {
+    "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+    "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
     "source": "https://feeds.bbci.co.uk/news/rss.xml"
   },
   {
@@ -40,18 +45,13 @@
     "source": "https://feeds.bbci.co.uk/news/rss.xml"
   },
   {
-    "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "title": "Safety warning issued two years before Glasgow carnival ride accident",
+    "summary": "A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.",
     "source": "https://feeds.bbci.co.uk/news/rss.xml"
   },
   {
-    "title": "Root leads England to statement win in South Africa",
-    "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-    "source": "https://feeds.bbci.co.uk/news/rss.xml"
-  },
-  {
-    "title": "Iran bans sale of GTA 6 over violence and nudity",
-    "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+    "title": "'Dunesday' helps smash US box office record with $465m weekend",
+    "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
     "source": "https://feeds.bbci.co.uk/news/rss.xml"
   },
   {
@@ -90,14 +90,74 @@
     "source": "https://feeds.bbci.co.uk/news/rss.xml"
   },
   {
-    "title": "Doctors could have saved my husband's life - but they let him die",
-    "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
+    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
     "source": "https://feeds.bbci.co.uk/news/rss.xml"
   },
   {
-    "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-    "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+    "title": "Iran bans sale of GTA 6 over violence and nudity",
+    "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
     "source": "https://feeds.bbci.co.uk/news/rss.xml"
+  },
+  {
+    "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+    "summary": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "Local New York governments sue Trump over Lake Ontario name change",
+    "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+    "summary": "Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+    "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+    "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+    "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns &#039;acts of terror&#039;.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+    "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino&#039;s side sink.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+    "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "Chile suspends Anglo American copper mine after toxic river spill",
+    "summary": "Chile ordered Anglo American&#039;s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+    "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+    "summary": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+    "summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+    "source": "https://www.aljazeera.com/xml/rss/all.xml"
   },
   {
     "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
@@ -137,66 +197,6 @@
   {
     "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
     "summary": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-    "summary": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-    "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-    "summary": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be &#039;politically costly&#039; at home.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-    "summary": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "Explosion near Tehran kills two in suspected assassination",
-    "summary": "Iran&#039;s judiciary orders an inquiry into the blast that killed &#039;senior expert&#039; and his driver.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "Nine Months of Lies",
-    "summary": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "Fire kills furniture factory workers in India",
-    "summary": "Fire kills furniture factory workers in India",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "US border security chief vows to ramp up ICE arrests next year",
-    "summary": "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "Arsenal vs Manchester United LIVE: Premier League",
-    "summary": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-    "summary": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-    "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
-    "source": "https://www.aljazeera.com/xml/rss/all.xml"
-  },
-  {
-    "title": "India cricket board says funds recovered after bank cyberattack",
-    "summary": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
     "source": "https://www.aljazeera.com/xml/rss/all.xml"
   }
 ]
