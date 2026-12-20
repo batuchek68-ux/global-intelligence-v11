@@ -1,11 +1,27 @@
 {
   "keywords": [
     [
+      "over",
+      6
+    ],
+    [
+      "not",
+      4
+    ],
+    [
+      "christmas",
+      4
+    ],
+    [
+      "new",
+      4
+    ],
+    [
       "says",
       3
     ],
     [
-      "protests",
+      "calls",
       3
     ],
     [
@@ -13,7 +29,11 @@
       3
     ],
     [
-      "three",
+      "home",
+      3
+    ],
+    [
+      "with",
       3
     ],
     [
@@ -21,7 +41,7 @@
       3
     ],
     [
-      "forces",
+      "but",
       3
     ],
     [
@@ -29,23 +49,27 @@
       2
     ],
     [
-      "king",
+      "government",
       2
     ],
     [
-      "over",
+      "vance",
       2
     ],
     [
-      "israel",
+      "booed",
       2
     ],
     [
-      "first",
+      "conservative",
       2
     ],
     [
-      "calls",
+      "conference",
+      2
+    ],
+    [
+      "international",
       2
     ],
     [
@@ -53,41 +77,33 @@
       2
     ],
     [
-      "christmas",
-      2
-    ],
-    [
-      "was",
-      2
-    ],
-    [
-      "year",
-      2
-    ],
-    [
-      "new",
-      2
-    ],
-    [
-      "dead",
-      2
-    ],
-    [
-      "heres",
-      2
-    ],
-    [
-      "home",
+      "first",
       2
     ]
   ],
   "topics": [
     {
+      "name": "over",
+      "count": 6
+    },
+    {
+      "name": "not",
+      "count": 4
+    },
+    {
+      "name": "christmas",
+      "count": 4
+    },
+    {
+      "name": "new",
+      "count": 4
+    },
+    {
       "name": "says",
       "count": 3
     },
     {
-      "name": "protests",
+      "name": "calls",
       "count": 3
     },
     {
@@ -95,33 +111,17 @@
       "count": 3
     },
     {
-      "name": "three",
+      "name": "home",
+      "count": 3
+    },
+    {
+      "name": "with",
       "count": 3
     },
     {
       "name": "what",
       "count": 3
-    },
-    {
-      "name": "forces",
-      "count": 3
-    },
-    {
-      "name": "against",
-      "count": 2
-    },
-    {
-      "name": "king",
-      "count": 2
-    },
-    {
-      "name": "over",
-      "count": 2
-    },
-    {
-      "name": "israel",
-      "count": 2
     }
   ],
-  "updated_at": "2026-12-20 04:23:30.753178"
+  "updated_at": "2026-12-20 11:50:49.670768"
 }
