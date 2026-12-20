@@ -1,51 +1,59 @@
 {
   "keywords": [
     [
-      "after",
-      5
-    ],
-    [
-      "you",
+      "says",
       3
     ],
     [
-      "christmas",
+      "protests",
       3
     ],
     [
-      "killed",
-      3
-    ],
-    [
-      "why",
-      3
-    ],
-    [
-      "gaza",
-      3
-    ],
-    [
-      "strike",
-      3
-    ],
-    [
-      "israel",
+      "its",
       3
     ],
     [
       "three",
+      3
+    ],
+    [
+      "what",
+      3
+    ],
+    [
+      "forces",
+      3
+    ],
+    [
+      "against",
       2
     ],
     [
-      "says",
+      "king",
       2
     ],
     [
-      "are",
+      "over",
       2
     ],
     [
-      "him",
+      "israel",
+      2
+    ],
+    [
+      "first",
+      2
+    ],
+    [
+      "calls",
+      2
+    ],
+    [
+      "come",
+      2
+    ],
+    [
+      "christmas",
       2
     ],
     [
@@ -53,75 +61,67 @@
       2
     ],
     [
-      "car",
+      "year",
       2
     ],
     [
-      "your",
+      "new",
       2
     ],
     [
-      "bbc",
+      "dead",
       2
     ],
     [
-      "years",
+      "heres",
       2
     ],
     [
-      "how",
-      2
-    ],
-    [
-      "out",
-      2
-    ],
-    [
-      "child",
+      "home",
       2
     ]
   ],
   "topics": [
     {
-      "name": "after",
-      "count": 5
-    },
-    {
-      "name": "you",
+      "name": "says",
       "count": 3
     },
     {
-      "name": "christmas",
+      "name": "protests",
       "count": 3
     },
     {
-      "name": "killed",
-      "count": 3
-    },
-    {
-      "name": "why",
-      "count": 3
-    },
-    {
-      "name": "gaza",
-      "count": 3
-    },
-    {
-      "name": "strike",
-      "count": 3
-    },
-    {
-      "name": "israel",
+      "name": "its",
       "count": 3
     },
     {
       "name": "three",
+      "count": 3
+    },
+    {
+      "name": "what",
+      "count": 3
+    },
+    {
+      "name": "forces",
+      "count": 3
+    },
+    {
+      "name": "against",
       "count": 2
     },
     {
-      "name": "says",
+      "name": "king",
+      "count": 2
+    },
+    {
+      "name": "over",
+      "count": 2
+    },
+    {
+      "name": "israel",
       "count": 2
     }
   ],
-  "updated_at": "2026-12-19 21:01:17.895787"
+  "updated_at": "2026-12-20 04:23:30.753178"
 }
