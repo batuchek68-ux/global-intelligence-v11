@@ -1,67 +1,51 @@
 {
   "keywords": [
     [
-      "says",
-      5
+      "christmas",
+      7
     ],
     [
-      "christmas",
+      "how",
       5
     ],
     [
       "after",
-      4
-    ],
-    [
-      "hezbollah",
-      4
-    ],
-    [
-      "protest",
       3
     ],
     [
-      "will",
+      "against",
       3
-    ],
-    [
-      "how",
-      3
-    ],
-    [
-      "are",
-      3
-    ],
-    [
-      "amid",
-      3
-    ],
-    [
-      "must",
-      2
-    ],
-    [
-      "two",
-      2
-    ],
-    [
-      "mass",
-      2
-    ],
-    [
-      "beirut",
-      2
     ],
     [
       "watch",
+      3
+    ],
+    [
+      "new",
+      3
+    ],
+    [
+      "says",
+      3
+    ],
+    [
+      "your",
+      3
+    ],
+    [
+      "probe",
+      3
+    ],
+    [
+      "man",
       2
     ],
     [
-      "presents",
+      "like",
       2
     ],
     [
-      "last",
+      "back",
       2
     ],
     [
@@ -69,59 +53,75 @@
       2
     ],
     [
-      "over",
+      "with",
       2
     ],
     [
-      "what",
+      "dies",
       2
     ],
     [
-      "get",
+      "can",
+      2
+    ],
+    [
+      "ukraine",
+      2
+    ],
+    [
+      "bridge",
+      2
+    ],
+    [
+      "halted",
+      2
+    ],
+    [
+      "are",
       2
     ]
   ],
   "topics": [
     {
-      "name": "says",
-      "count": 5
+      "name": "christmas",
+      "count": 7
     },
     {
-      "name": "christmas",
+      "name": "how",
       "count": 5
     },
     {
       "name": "after",
-      "count": 4
-    },
-    {
-      "name": "hezbollah",
-      "count": 4
-    },
-    {
-      "name": "protest",
       "count": 3
     },
     {
-      "name": "will",
+      "name": "against",
       "count": 3
     },
     {
-      "name": "how",
+      "name": "watch",
       "count": 3
     },
     {
-      "name": "are",
+      "name": "new",
       "count": 3
     },
     {
-      "name": "amid",
+      "name": "says",
       "count": 3
     },
     {
-      "name": "must",
+      "name": "your",
+      "count": 3
+    },
+    {
+      "name": "probe",
+      "count": 3
+    },
+    {
+      "name": "man",
       "count": 2
     }
   ],
-  "updated_at": "2026-12-21 04:50:52.604450"
+  "updated_at": "2026-12-21 14:41:03.386948"
 }
