@@ -1,127 +1,127 @@
 {
   "keywords": [
     [
-      "after",
-      7
-    ],
-    [
       "says",
       5
     ],
     [
-      "over",
-      4
+      "christmas",
+      5
     ],
     [
-      "israeli",
-      4
-    ],
-    [
-      "gaza",
+      "after",
       4
     ],
     [
       "hezbollah",
-      3
-    ],
-    [
-      "beirut",
-      3
-    ],
-    [
-      "christmas",
-      3
-    ],
-    [
-      "calls",
-      3
-    ],
-    [
-      "during",
-      3
-    ],
-    [
-      "new",
-      3
-    ],
-    [
-      "shooting",
-      3
-    ],
-    [
-      "eisenkot",
-      3
-    ],
-    [
-      "mass",
-      2
+      4
     ],
     [
       "protest",
-      2
+      3
     ],
     [
-      "reports",
-      2
+      "will",
+      3
     ],
     [
-      "from",
-      2
+      "how",
+      3
     ],
     [
-      "against",
-      2
+      "are",
+      3
+    ],
+    [
+      "amid",
+      3
     ],
     [
       "must",
       2
     ],
     [
-      "family",
+      "two",
+      2
+    ],
+    [
+      "mass",
+      2
+    ],
+    [
+      "beirut",
+      2
+    ],
+    [
+      "watch",
+      2
+    ],
+    [
+      "presents",
+      2
+    ],
+    [
+      "last",
+      2
+    ],
+    [
+      "bbc",
+      2
+    ],
+    [
+      "over",
+      2
+    ],
+    [
+      "what",
+      2
+    ],
+    [
+      "get",
       2
     ]
   ],
   "topics": [
     {
-      "name": "after",
-      "count": 7
-    },
-    {
       "name": "says",
       "count": 5
     },
     {
-      "name": "over",
-      "count": 4
+      "name": "christmas",
+      "count": 5
     },
     {
-      "name": "israeli",
-      "count": 4
-    },
-    {
-      "name": "gaza",
+      "name": "after",
       "count": 4
     },
     {
       "name": "hezbollah",
+      "count": 4
+    },
+    {
+      "name": "protest",
       "count": 3
     },
     {
-      "name": "beirut",
+      "name": "will",
       "count": 3
     },
     {
-      "name": "christmas",
+      "name": "how",
       "count": 3
     },
     {
-      "name": "calls",
+      "name": "are",
       "count": 3
     },
     {
-      "name": "during",
+      "name": "amid",
       "count": 3
+    },
+    {
+      "name": "must",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-20 21:18:16.531199"
+  "updated_at": "2026-12-21 04:50:52.604450"
 }
