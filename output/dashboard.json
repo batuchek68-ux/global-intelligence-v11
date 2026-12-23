@@ -1,127 +1,127 @@
 {
   "keywords": [
     [
-      "trump",
+      "from",
       6
     ],
     [
-      "after",
+      "christmas",
       5
+    ],
+    [
+      "israeli",
+      4
+    ],
+    [
+      "after",
+      3
     ],
     [
       "says",
-      5
+      3
+    ],
+    [
+      "israel",
+      3
+    ],
+    [
+      "syria",
+      3
+    ],
+    [
+      "trump",
+      3
     ],
     [
       "clint",
-      4
-    ],
-    [
-      "christmas",
-      4
-    ],
-    [
-      "iran",
-      4
-    ],
-    [
-      "eisenkot",
-      4
-    ],
-    [
-      "eastwood",
-      3
-    ],
-    [
-      "death",
-      3
-    ],
-    [
-      "with",
-      3
-    ],
-    [
-      "historic",
-      3
-    ],
-    [
-      "has",
-      3
-    ],
-    [
-      "what",
-      3
-    ],
-    [
-      "immediate",
-      3
-    ],
-    [
-      "plan",
-      3
-    ],
-    [
-      "his",
       2
     ],
     [
-      "man",
+      "hollywood",
       2
     ],
     [
-      "american",
+      "russian",
       2
     ],
     [
-      "deal",
+      "strikes",
       2
     ],
     [
       "kill",
       2
+    ],
+    [
+      "least",
+      2
+    ],
+    [
+      "ukraine",
+      2
+    ],
+    [
+      "ceasefire",
+      2
+    ],
+    [
+      "could",
+      2
+    ],
+    [
+      "controls",
+      2
+    ],
+    [
+      "world",
+      2
+    ],
+    [
+      "killer",
+      2
     ]
   ],
   "topics": [
     {
-      "name": "trump",
+      "name": "from",
       "count": 6
     },
     {
-      "name": "after",
+      "name": "christmas",
       "count": 5
+    },
+    {
+      "name": "israeli",
+      "count": 4
+    },
+    {
+      "name": "after",
+      "count": 3
     },
     {
       "name": "says",
-      "count": 5
+      "count": 3
+    },
+    {
+      "name": "israel",
+      "count": 3
+    },
+    {
+      "name": "syria",
+      "count": 3
+    },
+    {
+      "name": "trump",
+      "count": 3
     },
     {
       "name": "clint",
-      "count": 4
+      "count": 2
     },
     {
-      "name": "christmas",
-      "count": 4
-    },
-    {
-      "name": "iran",
-      "count": 4
-    },
-    {
-      "name": "eisenkot",
-      "count": 4
-    },
-    {
-      "name": "eastwood",
-      "count": 3
-    },
-    {
-      "name": "death",
-      "count": 3
-    },
-    {
-      "name": "with",
-      "count": 3
+      "name": "hollywood",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-23 05:29:10.925039"
+  "updated_at": "2026-12-23 13:25:15.024859"
 }
