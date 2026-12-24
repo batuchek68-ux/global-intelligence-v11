@@ -2,26 +2,22 @@
   "keywords": [
     [
       "christmas",
-      7
+      8
     ],
     [
-      "after",
-      6
-    ],
-    [
-      "ceasefire",
+      "over",
       4
     ],
     [
-      "russia",
+      "says",
+      4
+    ],
+    [
+      "ukraine",
       3
     ],
     [
-      "ahead",
-      3
-    ],
-    [
-      "hollywood",
+      "drone",
       3
     ],
     [
@@ -29,81 +25,81 @@
       3
     ],
     [
-      "eastwood",
+      "chief",
       3
     ],
     [
-      "man",
+      "down",
       3
     ],
     [
-      "how",
+      "trump",
       3
     ],
     [
-      "are",
-      3
-    ],
-    [
-      "south",
-      3
-    ],
-    [
-      "ukraine",
+      "ceasefire",
       2
     ],
     [
-      "deadly",
+      "sites",
       2
     ],
     [
-      "strike",
+      "2026",
       2
     ],
     [
-      "kyiv",
+      "china",
       2
     ],
     [
-      "death",
+      "extend",
       2
     ],
     [
-      "being",
+      "trade",
       2
     ],
     [
-      "before",
+      "truce",
+      2
+    ],
+    [
+      "months",
       2
     ],
     [
       "from",
+      2
+    ],
+    [
+      "after",
+      2
+    ],
+    [
+      "continue",
       2
     ]
   ],
   "topics": [
     {
       "name": "christmas",
-      "count": 7
+      "count": 8
     },
     {
-      "name": "after",
-      "count": 6
-    },
-    {
-      "name": "ceasefire",
+      "name": "over",
       "count": 4
     },
     {
-      "name": "russia",
+      "name": "says",
+      "count": 4
+    },
+    {
+      "name": "ukraine",
       "count": 3
     },
     {
-      "name": "ahead",
-      "count": 3
-    },
-    {
-      "name": "hollywood",
+      "name": "drone",
       "count": 3
     },
     {
@@ -111,17 +107,21 @@
       "count": 3
     },
     {
-      "name": "eastwood",
+      "name": "chief",
       "count": 3
     },
     {
-      "name": "man",
+      "name": "down",
       "count": 3
     },
     {
-      "name": "how",
+      "name": "trump",
       "count": 3
+    },
+    {
+      "name": "ceasefire",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-23 22:42:35.252420"
+  "updated_at": "2026-12-24 05:32:09.706982"
 }
