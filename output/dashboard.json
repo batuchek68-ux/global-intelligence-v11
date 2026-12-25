@@ -2,30 +2,58 @@
   "keywords": [
     [
       "christmas",
-      14
+      12
     ],
     [
-      "eve",
+      "santa",
       4
     ],
     [
-      "ukraine",
-      3
+      "trump",
+      4
+    ],
+    [
+      "says",
+      4
     ],
     [
       "after",
       3
     ],
     [
-      "over",
+      "its",
       3
     ],
     [
-      "first",
+      "floods",
+      3
+    ],
+    [
+      "international",
+      3
+    ],
+    [
+      "with",
+      3
+    ],
+    [
+      "amid",
+      3
+    ],
+    [
+      "peace",
       2
     ],
     [
-      "two",
+      "front",
+      2
+    ],
+    [
+      "line",
+      2
+    ],
+    [
+      "ceasefire",
       2
     ],
     [
@@ -33,95 +61,67 @@
       2
     ],
     [
-      "court",
+      "why",
       2
     ],
     [
-      "spacewalk",
+      "eve",
       2
     ],
     [
-      "international",
+      "man",
       2
     ],
     [
-      "space",
+      "arrested",
       2
     ],
     [
-      "station",
-      2
-    ],
-    [
-      "who",
-      2
-    ],
-    [
-      "2026",
-      2
-    ],
-    [
-      "record",
-      2
-    ],
-    [
-      "ease",
-      2
-    ],
-    [
-      "killed",
-      2
-    ],
-    [
-      "take",
-      2
-    ],
-    [
-      "peace",
+      "calls",
       2
     ]
   ],
   "topics": [
     {
       "name": "christmas",
-      "count": 14
+      "count": 12
     },
     {
-      "name": "eve",
+      "name": "santa",
       "count": 4
     },
     {
-      "name": "ukraine",
-      "count": 3
+      "name": "trump",
+      "count": 4
+    },
+    {
+      "name": "says",
+      "count": 4
     },
     {
       "name": "after",
       "count": 3
     },
     {
-      "name": "over",
+      "name": "its",
       "count": 3
     },
     {
-      "name": "first",
-      "count": 2
+      "name": "floods",
+      "count": 3
     },
     {
-      "name": "two",
-      "count": 2
+      "name": "international",
+      "count": 3
     },
     {
-      "name": "years",
-      "count": 2
+      "name": "with",
+      "count": 3
     },
     {
-      "name": "court",
-      "count": 2
-    },
-    {
-      "name": "spacewalk",
-      "count": 2
+      "name": "amid",
+      "count": 3
     }
   ],
-  "updated_at": "2026-12-24 22:37:10.231729"
+  "updated_at": "2026-12-25 05:18:28.432231"
 }
