@@ -2,14 +2,10 @@
   "keywords": [
     [
       "christmas",
-      12
+      15
     ],
     [
-      "santa",
-      4
-    ],
-    [
-      "trump",
+      "day",
       4
     ],
     [
@@ -17,47 +13,63 @@
       4
     ],
     [
+      "with",
+      4
+    ],
+    [
       "after",
-      3
+      4
     ],
     [
       "its",
       3
     ],
     [
-      "floods",
-      3
-    ],
-    [
-      "international",
-      3
-    ],
-    [
-      "with",
-      3
-    ],
-    [
-      "amid",
-      3
-    ],
-    [
-      "peace",
+      "camilla",
       2
     ],
     [
-      "front",
+      "service",
       2
     ],
     [
-      "line",
+      "russia",
       2
     ],
     [
-      "ceasefire",
+      "ukraine",
       2
     ],
     [
-      "years",
+      "calls",
+      2
+    ],
+    [
+      "record",
+      2
+    ],
+    [
+      "china",
+      2
+    ],
+    [
+      "trump",
+      2
+    ],
+    [
+      "sign",
+      2
+    ],
+    [
+      "chip",
+      2
+    ],
+    [
+      "fans",
+      2
+    ],
+    [
+      "2026",
       2
     ],
     [
@@ -65,33 +77,17 @@
       2
     ],
     [
-      "eve",
-      2
-    ],
-    [
-      "man",
-      2
-    ],
-    [
-      "arrested",
-      2
-    ],
-    [
-      "calls",
+      "are",
       2
     ]
   ],
   "topics": [
     {
       "name": "christmas",
-      "count": 12
+      "count": 15
     },
     {
-      "name": "santa",
-      "count": 4
-    },
-    {
-      "name": "trump",
+      "name": "day",
       "count": 4
     },
     {
@@ -99,29 +95,33 @@
       "count": 4
     },
     {
+      "name": "with",
+      "count": 4
+    },
+    {
       "name": "after",
-      "count": 3
+      "count": 4
     },
     {
       "name": "its",
       "count": 3
     },
     {
-      "name": "floods",
-      "count": 3
+      "name": "camilla",
+      "count": 2
     },
     {
-      "name": "international",
-      "count": 3
+      "name": "service",
+      "count": 2
     },
     {
-      "name": "with",
-      "count": 3
+      "name": "russia",
+      "count": 2
     },
     {
-      "name": "amid",
-      "count": 3
+      "name": "ukraine",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-25 05:18:28.432231"
+  "updated_at": "2026-12-25 13:22:47.023355"
 }
