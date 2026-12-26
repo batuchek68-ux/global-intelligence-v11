@@ -5,19 +5,15 @@
       7
     ],
     [
-      "day",
+      "after",
       6
     ],
     [
-      "from",
+      "day",
       5
     ],
     [
-      "says",
-      5
-    ],
-    [
-      "after",
+      "new",
       4
     ],
     [
@@ -25,7 +21,7 @@
       4
     ],
     [
-      "soldiers",
+      "military",
       3
     ],
     [
@@ -33,51 +29,55 @@
       3
     ],
     [
-      "cuba",
+      "north",
       3
     ],
     [
-      "what",
+      "hezbollah",
       3
     ],
     [
-      "killed",
-      3
-    ],
-    [
-      "plans",
+      "over",
       2
     ],
     [
-      "premier",
+      "finland",
       2
     ],
     [
-      "league",
+      "accuses",
       2
     ],
     [
-      "boko",
+      "russia",
       2
     ],
     [
-      "haram",
+      "airspace",
       2
     ],
     [
-      "chad",
+      "days",
       2
     ],
     [
-      "near",
+      "down",
       2
     ],
     [
-      "border",
+      "missile",
       2
     ],
     [
-      "thousands",
+      "falls",
+      2
+    ],
+    [
+      "russian",
+      2
+    ],
+    [
+      "ahead",
       2
     ]
   ],
@@ -87,19 +87,15 @@
       "count": 7
     },
     {
-      "name": "day",
+      "name": "after",
       "count": 6
     },
     {
-      "name": "from",
+      "name": "day",
       "count": 5
     },
     {
-      "name": "says",
-      "count": 5
-    },
-    {
-      "name": "after",
+      "name": "new",
       "count": 4
     },
     {
@@ -107,7 +103,7 @@
       "count": 4
     },
     {
-      "name": "soldiers",
+      "name": "military",
       "count": 3
     },
     {
@@ -115,13 +111,17 @@
       "count": 3
     },
     {
-      "name": "cuba",
+      "name": "north",
       "count": 3
     },
     {
-      "name": "what",
+      "name": "hezbollah",
       "count": 3
+    },
+    {
+      "name": "over",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-26 12:41:47.209829"
+  "updated_at": "2026-12-26 21:33:47.561188"
 }
