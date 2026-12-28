@@ -1,31 +1,51 @@
 {
   "keywords": [
     [
-      "killed",
+      "return",
       5
     ],
     [
-      "kills",
-      3
+      "trump",
+      4
     ],
     [
       "says",
+      4
+    ],
+    [
+      "will",
       3
     ],
     [
-      "funeral",
+      "chip",
+      3
+    ],
+    [
+      "serbias",
+      3
+    ],
+    [
+      "presidential",
+      3
+    ],
+    [
+      "year",
+      3
+    ],
+    [
+      "rock",
+      3
+    ],
+    [
+      "more",
       2
     ],
     [
-      "hezbollah",
+      "not",
       2
     ],
     [
-      "commander",
-      2
-    ],
-    [
-      "israeli",
+      "sign",
       2
     ],
     [
@@ -33,43 +53,7 @@
       2
     ],
     [
-      "two",
-      2
-    ],
-    [
-      "crash",
-      2
-    ],
-    [
-      "serbias",
-      2
-    ],
-    [
-      "declares",
-      2
-    ],
-    [
-      "presidential",
-      2
-    ],
-    [
-      "election",
-      2
-    ],
-    [
-      "out",
-      2
-    ],
-    [
-      "return",
-      2
-    ],
-    [
-      "say",
-      2
-    ],
-    [
-      "all",
+      "russia",
       2
     ],
     [
@@ -77,51 +61,67 @@
       2
     ],
     [
-      "crush",
+      "first",
+      2
+    ],
+    [
+      "last",
+      2
+    ],
+    [
+      "singapore",
+      2
+    ],
+    [
+      "megaspeed",
+      2
+    ],
+    [
+      "nvidia",
       2
     ]
   ],
   "topics": [
     {
-      "name": "killed",
+      "name": "return",
       "count": 5
     },
     {
-      "name": "kills",
-      "count": 3
+      "name": "trump",
+      "count": 4
     },
     {
       "name": "says",
+      "count": 4
+    },
+    {
+      "name": "will",
       "count": 3
     },
     {
-      "name": "funeral",
-      "count": 2
+      "name": "chip",
+      "count": 3
     },
     {
-      "name": "hezbollah",
-      "count": 2
+      "name": "serbias",
+      "count": 3
     },
     {
-      "name": "commander",
-      "count": 2
+      "name": "presidential",
+      "count": 3
     },
     {
-      "name": "israeli",
-      "count": 2
+      "name": "year",
+      "count": 3
     },
     {
-      "name": "strike",
-      "count": 2
+      "name": "rock",
+      "count": 3
     },
     {
-      "name": "two",
-      "count": 2
-    },
-    {
-      "name": "crash",
+      "name": "more",
       "count": 2
     }
   ],
-  "updated_at": "2026-12-27 21:59:07.860133"
+  "updated_at": "2026-12-28 05:35:25.315054"
 }
