@@ -1,31 +1,39 @@
 {
   "keywords": [
     [
+      "cuba",
+      9
+    ],
+    [
+      "what",
+      3
+    ],
+    [
+      "know",
+      3
+    ],
+    [
+      "after",
+      3
+    ],
+    [
+      "strike",
+      3
+    ],
+    [
+      "sheikh",
+      3
+    ],
+    [
+      "hasina",
+      3
+    ],
+    [
       "return",
-      5
-    ],
-    [
-      "trump",
-      4
-    ],
-    [
-      "says",
-      4
-    ],
-    [
-      "will",
       3
     ],
     [
-      "chip",
-      3
-    ],
-    [
-      "serbias",
-      3
-    ],
-    [
-      "presidential",
+      "2027",
       3
     ],
     [
@@ -33,95 +41,87 @@
       3
     ],
     [
-      "rock",
+      "strikes",
       3
     ],
     [
-      "more",
+      "far",
       2
     ],
     [
-      "not",
+      "attack",
       2
     ],
     [
-      "sign",
+      "military",
       2
     ],
     [
-      "strike",
+      "ousted",
       2
     ],
     [
-      "russia",
+      "vows",
       2
     ],
     [
-      "2027",
+      "attempt",
       2
     ],
     [
-      "first",
+      "bangladesh",
       2
     ],
     [
-      "last",
+      "cuts",
       2
     ],
     [
-      "singapore",
-      2
-    ],
-    [
-      "megaspeed",
-      2
-    ],
-    [
-      "nvidia",
+      "warns",
       2
     ]
   ],
   "topics": [
     {
+      "name": "cuba",
+      "count": 9
+    },
+    {
+      "name": "what",
+      "count": 3
+    },
+    {
+      "name": "know",
+      "count": 3
+    },
+    {
+      "name": "after",
+      "count": 3
+    },
+    {
+      "name": "strike",
+      "count": 3
+    },
+    {
+      "name": "sheikh",
+      "count": 3
+    },
+    {
+      "name": "hasina",
+      "count": 3
+    },
+    {
       "name": "return",
-      "count": 5
-    },
-    {
-      "name": "trump",
-      "count": 4
-    },
-    {
-      "name": "says",
-      "count": 4
-    },
-    {
-      "name": "will",
       "count": 3
     },
     {
-      "name": "chip",
-      "count": 3
-    },
-    {
-      "name": "serbias",
-      "count": 3
-    },
-    {
-      "name": "presidential",
+      "name": "2027",
       "count": 3
     },
     {
       "name": "year",
       "count": 3
-    },
-    {
-      "name": "rock",
-      "count": 3
-    },
-    {
-      "name": "more",
-      "count": 2
     }
   ],
-  "updated_at": "2026-12-28 05:35:25.315054"
+  "updated_at": "2026-12-28 15:57:51.330090"
 }
