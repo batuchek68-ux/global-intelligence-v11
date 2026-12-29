@@ -2,62 +2,66 @@
   "keywords": [
     [
       "cuba",
-      9
+      11
+    ],
+    [
+      "trump",
+      4
     ],
     [
       "what",
-      3
-    ],
-    [
-      "know",
-      3
-    ],
-    [
-      "after",
-      3
+      4
     ],
     [
       "strike",
-      3
-    ],
-    [
-      "sheikh",
-      3
-    ],
-    [
-      "hasina",
-      3
-    ],
-    [
-      "return",
-      3
-    ],
-    [
-      "2027",
-      3
-    ],
-    [
-      "year",
-      3
-    ],
-    [
-      "strikes",
-      3
-    ],
-    [
-      "far",
-      2
+      4
     ],
     [
       "attack",
+      4
+    ],
+    [
+      "why",
+      4
+    ],
+    [
+      "strikes",
+      4
+    ],
+    [
+      "bangladesh",
+      3
+    ],
+    [
+      "about",
       2
     ],
     [
-      "military",
+      "burnham",
       2
     ],
     [
-      "ousted",
+      "british",
+      2
+    ],
+    [
+      "couple",
+      2
+    ],
+    [
+      "iran",
+      2
+    ],
+    [
+      "help",
+      2
+    ],
+    [
+      "sheikh",
+      2
+    ],
+    [
+      "hasina",
       2
     ],
     [
@@ -65,63 +69,59 @@
       2
     ],
     [
-      "attempt",
+      "after",
       2
     ],
     [
-      "bangladesh",
+      "2027",
       2
     ],
     [
-      "cuts",
-      2
-    ],
-    [
-      "warns",
+      "history",
       2
     ]
   ],
   "topics": [
     {
       "name": "cuba",
-      "count": 9
+      "count": 11
+    },
+    {
+      "name": "trump",
+      "count": 4
     },
     {
       "name": "what",
-      "count": 3
-    },
-    {
-      "name": "know",
-      "count": 3
-    },
-    {
-      "name": "after",
-      "count": 3
+      "count": 4
     },
     {
       "name": "strike",
+      "count": 4
+    },
+    {
+      "name": "attack",
+      "count": 4
+    },
+    {
+      "name": "why",
+      "count": 4
+    },
+    {
+      "name": "strikes",
+      "count": 4
+    },
+    {
+      "name": "bangladesh",
       "count": 3
     },
     {
-      "name": "sheikh",
-      "count": 3
+      "name": "about",
+      "count": 2
     },
     {
-      "name": "hasina",
-      "count": 3
-    },
-    {
-      "name": "return",
-      "count": 3
-    },
-    {
-      "name": "2027",
-      "count": 3
-    },
-    {
-      "name": "year",
-      "count": 3
+      "name": "burnham",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-28 15:57:51.330090"
+  "updated_at": "2026-12-29 01:37:43.953072"
 }
