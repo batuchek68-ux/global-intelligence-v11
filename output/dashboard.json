@@ -2,38 +2,42 @@
   "keywords": [
     [
       "cuba",
-      9
-    ],
-    [
-      "what",
-      6
-    ],
-    [
-      "after",
-      5
-    ],
-    [
-      "strikes",
-      4
+      12
     ],
     [
       "attack",
+      5
+    ],
+    [
+      "says",
+      5
+    ],
+    [
+      "why",
+      5
+    ],
+    [
+      "over",
+      5
+    ],
+    [
+      "after",
       4
     ],
     [
+      "how",
+      4
+    ],
+    [
+      "trump",
+      4
+    ],
+    [
+      "strikes",
+      3
+    ],
+    [
       "strike",
-      3
-    ],
-    [
-      "whats",
-      3
-    ],
-    [
-      "behind",
-      3
-    ],
-    [
-      "second",
       3
     ],
     [
@@ -41,87 +45,83 @@
       3
     ],
     [
-      "bombs",
+      "people",
+      3
+    ],
+    [
+      "group",
+      3
+    ],
+    [
+      "emergency",
       2
     ],
     [
-      "ties",
+      "meeting",
       2
     ],
     [
-      "series",
+      "cant",
       2
     ],
     [
-      "say",
+      "support",
       2
     ],
     [
-      "england",
+      "snow",
       2
     ],
     [
-      "test",
+      "weather",
       2
     ],
     [
-      "dead",
-      2
-    ],
-    [
-      "five",
-      2
-    ],
-    [
-      "chow",
-      2
-    ],
-    [
-      "trump",
+      "russian",
       2
     ]
   ],
   "topics": [
     {
       "name": "cuba",
-      "count": 9
-    },
-    {
-      "name": "what",
-      "count": 6
-    },
-    {
-      "name": "after",
-      "count": 5
-    },
-    {
-      "name": "strikes",
-      "count": 4
+      "count": 12
     },
     {
       "name": "attack",
+      "count": 5
+    },
+    {
+      "name": "says",
+      "count": 5
+    },
+    {
+      "name": "why",
+      "count": 5
+    },
+    {
+      "name": "over",
+      "count": 5
+    },
+    {
+      "name": "after",
       "count": 4
+    },
+    {
+      "name": "how",
+      "count": 4
+    },
+    {
+      "name": "trump",
+      "count": 4
+    },
+    {
+      "name": "strikes",
+      "count": 3
     },
     {
       "name": "strike",
       "count": 3
-    },
-    {
-      "name": "whats",
-      "count": 3
-    },
-    {
-      "name": "behind",
-      "count": 3
-    },
-    {
-      "name": "second",
-      "count": 3
-    },
-    {
-      "name": "has",
-      "count": 3
     }
   ],
-  "updated_at": "2026-12-29 14:46:03.425087"
+  "updated_at": "2026-12-29 23:16:54.430346"
 }
