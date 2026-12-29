@@ -2,18 +2,18 @@
   "keywords": [
     [
       "cuba",
-      11
-    ],
-    [
-      "trump",
-      4
+      9
     ],
     [
       "what",
-      4
+      6
     ],
     [
-      "strike",
+      "after",
+      5
+    ],
+    [
+      "strikes",
       4
     ],
     [
@@ -21,81 +21,81 @@
       4
     ],
     [
-      "why",
-      4
-    ],
-    [
-      "strikes",
-      4
-    ],
-    [
-      "bangladesh",
+      "strike",
       3
     ],
     [
-      "about",
+      "whats",
+      3
+    ],
+    [
+      "behind",
+      3
+    ],
+    [
+      "second",
+      3
+    ],
+    [
+      "has",
+      3
+    ],
+    [
+      "bombs",
       2
     ],
     [
-      "burnham",
+      "ties",
       2
     ],
     [
-      "british",
+      "series",
       2
     ],
     [
-      "couple",
+      "say",
       2
     ],
     [
-      "iran",
+      "england",
       2
     ],
     [
-      "help",
+      "test",
       2
     ],
     [
-      "sheikh",
+      "dead",
       2
     ],
     [
-      "hasina",
+      "five",
       2
     ],
     [
-      "vows",
+      "chow",
       2
     ],
     [
-      "after",
-      2
-    ],
-    [
-      "2027",
-      2
-    ],
-    [
-      "history",
+      "trump",
       2
     ]
   ],
   "topics": [
     {
       "name": "cuba",
-      "count": 11
-    },
-    {
-      "name": "trump",
-      "count": 4
+      "count": 9
     },
     {
       "name": "what",
-      "count": 4
+      "count": 6
     },
     {
-      "name": "strike",
+      "name": "after",
+      "count": 5
+    },
+    {
+      "name": "strikes",
       "count": 4
     },
     {
@@ -103,25 +103,25 @@
       "count": 4
     },
     {
-      "name": "why",
-      "count": 4
-    },
-    {
-      "name": "strikes",
-      "count": 4
-    },
-    {
-      "name": "bangladesh",
+      "name": "strike",
       "count": 3
     },
     {
-      "name": "about",
-      "count": 2
+      "name": "whats",
+      "count": 3
     },
     {
-      "name": "burnham",
-      "count": 2
+      "name": "behind",
+      "count": 3
+    },
+    {
+      "name": "second",
+      "count": 3
+    },
+    {
+      "name": "has",
+      "count": 3
     }
   ],
-  "updated_at": "2026-12-29 01:37:43.953072"
+  "updated_at": "2026-12-29 14:46:03.425087"
 }
