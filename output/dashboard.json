@@ -2,126 +2,126 @@
   "keywords": [
     [
       "cuba",
-      12
+      9
     ],
     [
-      "attack",
-      5
+      "strikes",
+      6
     ],
     [
       "says",
-      5
+      6
     ],
     [
-      "why",
+      "with",
       5
     ],
     [
       "over",
-      5
-    ],
-    [
-      "after",
       4
     ],
     [
-      "how",
+      "new",
       4
     ],
     [
       "trump",
-      4
-    ],
-    [
-      "strikes",
       3
     ],
     [
-      "strike",
+      "iran",
       3
     ],
     [
-      "has",
+      "could",
       3
     ],
     [
-      "people",
+      "after",
       3
     ],
     [
-      "group",
+      "world",
       3
     ],
     [
-      "emergency",
+      "how",
+      3
+    ],
+    [
+      "rubio",
+      3
+    ],
+    [
+      "between",
       2
     ],
     [
-      "meeting",
+      "what",
       2
     ],
     [
-      "cant",
+      "dies",
       2
     ],
     [
-      "support",
+      "why",
       2
     ],
     [
-      "snow",
+      "are",
       2
     ],
     [
-      "weather",
+      "beau",
       2
     ],
     [
-      "russian",
+      "greaves",
       2
     ]
   ],
   "topics": [
     {
       "name": "cuba",
-      "count": 12
+      "count": 9
     },
     {
-      "name": "attack",
-      "count": 5
+      "name": "strikes",
+      "count": 6
     },
     {
       "name": "says",
-      "count": 5
+      "count": 6
     },
     {
-      "name": "why",
+      "name": "with",
       "count": 5
     },
     {
       "name": "over",
-      "count": 5
-    },
-    {
-      "name": "after",
       "count": 4
     },
     {
-      "name": "how",
+      "name": "new",
       "count": 4
     },
     {
       "name": "trump",
-      "count": 4
-    },
-    {
-      "name": "strikes",
       "count": 3
     },
     {
-      "name": "strike",
+      "name": "iran",
+      "count": 3
+    },
+    {
+      "name": "could",
+      "count": 3
+    },
+    {
+      "name": "after",
       "count": 3
     }
   ],
-  "updated_at": "2026-12-29 23:16:54.430346"
+  "updated_at": "2026-12-30 05:41:09.158311"
 }
