@@ -2,46 +2,34 @@
   "keywords": [
     [
       "new",
-      7
-    ],
-    [
-      "after",
-      5
+      6
     ],
     [
       "cuba",
-      4
-    ],
-    [
-      "strikes",
-      4
-    ],
-    [
-      "how",
-      4
+      5
     ],
     [
       "says",
+      5
+    ],
+    [
+      "attack",
+      5
+    ],
+    [
+      "honours",
+      4
+    ],
+    [
+      "after",
+      4
+    ],
+    [
+      "year",
       3
     ],
     [
-      "years",
-      3
-    ],
-    [
-      "day",
-      3
-    ],
-    [
-      "accident",
-      3
-    ],
-    [
-      "with",
-      3
-    ],
-    [
-      "why",
+      "will",
       3
     ],
     [
@@ -49,7 +37,27 @@
       3
     ],
     [
-      "watch",
+      "drone",
+      3
+    ],
+    [
+      "israel",
+      3
+    ],
+    [
+      "norris",
+      2
+    ],
+    [
+      "who",
+      2
+    ],
+    [
+      "safety",
+      2
+    ],
+    [
+      "ceasefire",
       2
     ],
     [
@@ -57,71 +65,63 @@
       2
     ],
     [
-      "out",
+      "watch",
       2
     ],
     [
-      "year",
+      "hope",
       2
     ],
     [
-      "from",
+      "president",
       2
     ],
     [
-      "storm",
-      2
-    ],
-    [
-      "its",
-      2
-    ],
-    [
-      "big",
+      "years",
       2
     ]
   ],
   "topics": [
     {
       "name": "new",
-      "count": 7
-    },
-    {
-      "name": "after",
-      "count": 5
+      "count": 6
     },
     {
       "name": "cuba",
-      "count": 4
-    },
-    {
-      "name": "strikes",
-      "count": 4
-    },
-    {
-      "name": "how",
-      "count": 4
+      "count": 5
     },
     {
       "name": "says",
+      "count": 5
+    },
+    {
+      "name": "attack",
+      "count": 5
+    },
+    {
+      "name": "honours",
+      "count": 4
+    },
+    {
+      "name": "after",
+      "count": 4
+    },
+    {
+      "name": "year",
       "count": 3
     },
     {
-      "name": "years",
+      "name": "will",
       "count": 3
     },
     {
-      "name": "day",
+      "name": "are",
       "count": 3
     },
     {
-      "name": "accident",
-      "count": 3
-    },
-    {
-      "name": "with",
+      "name": "drone",
       "count": 3
     }
   ],
-  "updated_at": "2026-12-30 13:54:11.065051"
+  "updated_at": "2026-12-30 23:25:42.446298"
 }
