@@ -1,127 +1,127 @@
 {
   "keywords": [
     [
-      "cuba",
-      9
-    ],
-    [
-      "strikes",
-      6
-    ],
-    [
-      "says",
-      6
-    ],
-    [
-      "with",
-      5
-    ],
-    [
-      "over",
-      4
-    ],
-    [
       "new",
-      4
-    ],
-    [
-      "trump",
-      3
-    ],
-    [
-      "iran",
-      3
-    ],
-    [
-      "could",
-      3
+      7
     ],
     [
       "after",
-      3
+      5
     ],
     [
-      "world",
-      3
+      "cuba",
+      4
+    ],
+    [
+      "strikes",
+      4
     ],
     [
       "how",
+      4
+    ],
+    [
+      "says",
       3
     ],
     [
-      "rubio",
+      "years",
       3
     ],
     [
-      "between",
-      2
+      "day",
+      3
     ],
     [
-      "what",
-      2
+      "accident",
+      3
     ],
     [
-      "dies",
-      2
+      "with",
+      3
     ],
     [
       "why",
-      2
+      3
     ],
     [
       "are",
+      3
+    ],
+    [
+      "watch",
       2
     ],
     [
-      "beau",
+      "ukraine",
       2
     ],
     [
-      "greaves",
+      "out",
+      2
+    ],
+    [
+      "year",
+      2
+    ],
+    [
+      "from",
+      2
+    ],
+    [
+      "storm",
+      2
+    ],
+    [
+      "its",
+      2
+    ],
+    [
+      "big",
       2
     ]
   ],
   "topics": [
     {
-      "name": "cuba",
-      "count": 9
-    },
-    {
-      "name": "strikes",
-      "count": 6
-    },
-    {
-      "name": "says",
-      "count": 6
-    },
-    {
-      "name": "with",
-      "count": 5
-    },
-    {
-      "name": "over",
-      "count": 4
-    },
-    {
       "name": "new",
-      "count": 4
-    },
-    {
-      "name": "trump",
-      "count": 3
-    },
-    {
-      "name": "iran",
-      "count": 3
-    },
-    {
-      "name": "could",
-      "count": 3
+      "count": 7
     },
     {
       "name": "after",
+      "count": 5
+    },
+    {
+      "name": "cuba",
+      "count": 4
+    },
+    {
+      "name": "strikes",
+      "count": 4
+    },
+    {
+      "name": "how",
+      "count": 4
+    },
+    {
+      "name": "says",
+      "count": 3
+    },
+    {
+      "name": "years",
+      "count": 3
+    },
+    {
+      "name": "day",
+      "count": 3
+    },
+    {
+      "name": "accident",
+      "count": 3
+    },
+    {
+      "name": "with",
       "count": 3
     }
   ],
-  "updated_at": "2026-12-30 05:41:09.158311"
+  "updated_at": "2026-12-30 13:54:11.065051"
 }
