@@ -1,127 +1,127 @@
 {
   "keywords": [
     [
-      "new",
-      6
-    ],
-    [
       "after",
-      5
+      8
     ],
     [
-      "honours",
-      4
-    ],
-    [
-      "from",
-      4
-    ],
-    [
-      "with",
-      4
-    ],
-    [
-      "attack",
-      4
-    ],
-    [
-      "how",
-      4
-    ],
-    [
-      "drone",
-      4
+      "new",
+      7
     ],
     [
       "year",
+      5
+    ],
+    [
+      "strikes",
+      4
+    ],
+    [
+      "missing",
       3
     ],
     [
-      "storm",
+      "trump",
       3
     ],
     [
-      "ceasefire",
+      "from",
       3
     ],
     [
-      "president",
+      "want",
       3
     ],
     [
-      "israeli",
+      "honours",
       3
     ],
     [
-      "attacks",
+      "says",
       3
     ],
     [
-      "norris",
+      "killed",
+      3
+    ],
+    [
+      "years",
+      3
+    ],
+    [
+      "2027",
+      3
+    ],
+    [
+      "least",
       2
     ],
     [
-      "who",
+      "dozens",
       2
     ],
     [
-      "inside",
+      "avalanche",
       2
     ],
     [
-      "battle",
+      "buries",
       2
     ],
     [
-      "lights",
+      "kashmir",
       2
     ],
     [
-      "between",
+      "village",
+      2
+    ],
+    [
+      "cubans",
       2
     ]
   ],
   "topics": [
     {
-      "name": "new",
-      "count": 6
-    },
-    {
       "name": "after",
-      "count": 5
+      "count": 8
     },
     {
-      "name": "honours",
-      "count": 4
-    },
-    {
-      "name": "from",
-      "count": 4
-    },
-    {
-      "name": "with",
-      "count": 4
-    },
-    {
-      "name": "attack",
-      "count": 4
-    },
-    {
-      "name": "how",
-      "count": 4
-    },
-    {
-      "name": "drone",
-      "count": 4
+      "name": "new",
+      "count": 7
     },
     {
       "name": "year",
+      "count": 5
+    },
+    {
+      "name": "strikes",
+      "count": 4
+    },
+    {
+      "name": "missing",
       "count": 3
     },
     {
-      "name": "storm",
+      "name": "trump",
+      "count": 3
+    },
+    {
+      "name": "from",
+      "count": 3
+    },
+    {
+      "name": "want",
+      "count": 3
+    },
+    {
+      "name": "honours",
+      "count": 3
+    },
+    {
+      "name": "says",
       "count": 3
     }
   ],
-  "updated_at": "2026-12-31 05:42:35.071067"
+  "updated_at": "2026-12-31 14:07:31.685527"
 }
