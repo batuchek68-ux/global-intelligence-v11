@@ -1,35 +1,35 @@
 {
   "keywords": [
     [
-      "after",
-      8
-    ],
-    [
       "new",
       7
     ],
     [
-      "year",
-      5
-    ],
-    [
-      "strikes",
-      4
-    ],
-    [
-      "missing",
-      3
+      "after",
+      6
     ],
     [
       "trump",
+      5
+    ],
+    [
+      "year",
+      4
+    ],
+    [
+      "says",
+      4
+    ],
+    [
+      "2027",
+      4
+    ],
+    [
+      "world",
       3
     ],
     [
-      "from",
-      3
-    ],
-    [
-      "want",
+      "cuba",
       3
     ],
     [
@@ -37,27 +37,15 @@
       3
     ],
     [
-      "says",
-      3
-    ],
-    [
-      "killed",
-      3
-    ],
-    [
-      "years",
-      3
-    ],
-    [
-      "2027",
-      3
-    ],
-    [
-      "least",
+      "fireworks",
       2
     ],
     [
-      "dozens",
+      "bell",
+      2
+    ],
+    [
+      "across",
       2
     ],
     [
@@ -65,53 +53,65 @@
       2
     ],
     [
-      "buries",
-      2
-    ],
-    [
       "kashmir",
       2
     ],
     [
-      "village",
+      "strikes",
       2
     ],
     [
-      "cubans",
+      "has",
+      2
+    ],
+    [
+      "eric",
+      2
+    ],
+    [
+      "over",
+      2
+    ],
+    [
+      "warns",
+      2
+    ],
+    [
+      "ukraine",
       2
     ]
   ],
   "topics": [
     {
-      "name": "after",
-      "count": 8
-    },
-    {
       "name": "new",
       "count": 7
     },
     {
-      "name": "year",
-      "count": 5
-    },
-    {
-      "name": "strikes",
-      "count": 4
-    },
-    {
-      "name": "missing",
-      "count": 3
+      "name": "after",
+      "count": 6
     },
     {
       "name": "trump",
+      "count": 5
+    },
+    {
+      "name": "year",
+      "count": 4
+    },
+    {
+      "name": "says",
+      "count": 4
+    },
+    {
+      "name": "2027",
+      "count": 4
+    },
+    {
+      "name": "world",
       "count": 3
     },
     {
-      "name": "from",
-      "count": 3
-    },
-    {
-      "name": "want",
+      "name": "cuba",
       "count": 3
     },
     {
@@ -119,9 +119,9 @@
       "count": 3
     },
     {
-      "name": "says",
-      "count": 3
+      "name": "fireworks",
+      "count": 2
     }
   ],
-  "updated_at": "2026-12-31 14:07:31.685527"
+  "updated_at": "2026-12-31 23:18:03.018387"
 }
