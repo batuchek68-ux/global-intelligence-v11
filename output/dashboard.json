@@ -2,26 +2,22 @@
   "keywords": [
     [
       "new",
-      7
-    ],
-    [
-      "after",
-      6
+      12
     ],
     [
       "trump",
-      5
+      6
     ],
     [
       "year",
+      5
+    ],
+    [
+      "war",
       4
     ],
     [
-      "says",
-      4
-    ],
-    [
-      "2027",
+      "cuba",
       4
     ],
     [
@@ -29,35 +25,43 @@
       3
     ],
     [
-      "cuba",
+      "energy",
       3
     ],
     [
-      "honours",
+      "years",
       3
     ],
     [
-      "fireworks",
-      2
+      "will",
+      3
+    ],
+    [
+      "iran",
+      3
     ],
     [
       "bell",
       2
     ],
     [
-      "across",
+      "celebrations",
       2
     ],
     [
-      "avalanche",
+      "rise",
       2
     ],
     [
-      "kashmir",
+      "after",
       2
     ],
     [
-      "strikes",
+      "raises",
+      2
+    ],
+    [
+      "tariffs",
       2
     ],
     [
@@ -65,45 +69,37 @@
       2
     ],
     [
+      "storm",
+      2
+    ],
+    [
       "eric",
       2
     ],
     [
-      "over",
-      2
-    ],
-    [
-      "warns",
-      2
-    ],
-    [
-      "ukraine",
+      "day",
       2
     ]
   ],
   "topics": [
     {
       "name": "new",
-      "count": 7
-    },
-    {
-      "name": "after",
-      "count": 6
+      "count": 12
     },
     {
       "name": "trump",
-      "count": 5
+      "count": 6
     },
     {
       "name": "year",
+      "count": 5
+    },
+    {
+      "name": "war",
       "count": 4
     },
     {
-      "name": "says",
-      "count": 4
-    },
-    {
-      "name": "2027",
+      "name": "cuba",
       "count": 4
     },
     {
@@ -111,17 +107,21 @@
       "count": 3
     },
     {
-      "name": "cuba",
+      "name": "energy",
       "count": 3
     },
     {
-      "name": "honours",
+      "name": "years",
       "count": 3
     },
     {
-      "name": "fireworks",
-      "count": 2
+      "name": "will",
+      "count": 3
+    },
+    {
+      "name": "iran",
+      "count": 3
     }
   ],
-  "updated_at": "2026-12-31 23:18:03.018387"
+  "updated_at": "2027-01-01 06:01:30.291309"
 }
