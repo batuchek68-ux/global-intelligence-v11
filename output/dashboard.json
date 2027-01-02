@@ -2,126 +2,126 @@
   "keywords": [
     [
       "iran",
-      10
-    ],
-    [
-      "new",
-      8
+      12
     ],
     [
       "strikes",
+      9
+    ],
+    [
+      "new",
       7
     ],
     [
-      "year",
-      6
+      "how",
+      4
+    ],
+    [
+      "attacks",
+      4
     ],
     [
       "trump",
-      5
-    ],
-    [
-      "after",
-      5
+      4
     ],
     [
       "what",
-      4
+      3
     ],
     [
-      "says",
-      4
+      "world",
+      3
+    ],
+    [
+      "warns",
+      3
+    ],
+    [
+      "2027",
+      3
+    ],
+    [
+      "after",
+      3
+    ],
+    [
+      "from",
+      3
+    ],
+    [
+      "usisraeli",
+      3
+    ],
+    [
+      "usisrael",
+      3
     ],
     [
       "israel",
-      4
-    ],
-    [
-      "war",
-      3
-    ],
-    [
-      "with",
-      3
-    ],
-    [
-      "know",
-      3
-    ],
-    [
-      "storm",
-      3
-    ],
-    [
-      "how",
-      3
-    ],
-    [
-      "years",
-      3
-    ],
-    [
-      "irans",
-      3
-    ],
-    [
-      "supreme",
-      3
-    ],
-    [
-      "leader",
-      3
-    ],
-    [
-      "fight",
       2
     ],
     [
-      "about",
+      "war",
+      2
+    ],
+    [
+      "with",
+      2
+    ],
+    [
+      "middle",
+      2
+    ],
+    [
+      "east",
+      2
+    ],
+    [
+      "could",
       2
     ]
   ],
   "topics": [
     {
       "name": "iran",
-      "count": 10
-    },
-    {
-      "name": "new",
-      "count": 8
+      "count": 12
     },
     {
       "name": "strikes",
+      "count": 9
+    },
+    {
+      "name": "new",
       "count": 7
     },
     {
-      "name": "year",
-      "count": 6
+      "name": "how",
+      "count": 4
+    },
+    {
+      "name": "attacks",
+      "count": 4
     },
     {
       "name": "trump",
-      "count": 5
-    },
-    {
-      "name": "after",
-      "count": 5
+      "count": 4
     },
     {
       "name": "what",
-      "count": 4
+      "count": 3
     },
     {
-      "name": "says",
-      "count": 4
+      "name": "world",
+      "count": 3
     },
     {
-      "name": "israel",
-      "count": 4
+      "name": "warns",
+      "count": 3
     },
     {
-      "name": "war",
+      "name": "2027",
       "count": 3
     }
   ],
-  "updated_at": "2027-01-02 05:31:44.477173"
+  "updated_at": "2027-01-02 13:18:06.108517"
 }
